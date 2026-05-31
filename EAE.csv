@@ -1,0 +1,2501 @@
+salario,entrenamiento,genero,municipio,nivel de educacion,experiencia
+" $52,600.40 ",No,F,Isabela,MSc,18.00
+" $48,742.60 ",No,F,Guaynabo,MSc,14.00
+" $54,077.80 ",Yes,F,Guaynabo,MBA,14.00
+" $47,251.20 ",No,F,Caguas,Bachelor,17.00
+" $52,236.60 ",Yes,F,Aibonito,Bachelor,20.00
+" $52,706.90 ",Yes,F,Isabela,Bachelor,18.00
+" $52,551.20 ",No,M,Rio Grande,Bachelor,9.00
+" $51,873.30 ",No,F,San Lorenzo,Bachelor,16.00
+" $52,942.60 ",No,M,Ponce,MSc,13.00
+" $56,868.80 ",Yes,F,Canovanas,Bachelor,11.00
+" $53,963.00 ",Yes,F,Hatillo,Bachelor,8.00
+" $54,775.60 ",Yes,F,Carolina,MSc,10.00
+" $54,403.40 ",Yes,F,Juncos,MSc,15.00
+" $51,665.40 ",Yes,F,Guaynabo,MSc,14.00
+" $55,924.00 ",Yes,F,Caguas,Bachelor,17.00
+" $45,881.10 ",No,F,Bayamon,MSc,12.00
+" $52,413.70 ",Yes,F,Carolina,MSc,8.00
+" $54,354.80 ",Yes,M,Gurabo,MBA,18.00
+" $57,491.60 ",Yes,M,Ponce,MSc,18.00
+" $49,484.20 ",No,M,Aguadilla,Bachelor,19.00
+" $60,683.20 ",Yes,M,Fajardo,Bachelor,9.00
+" $52,930.90 ",Yes,F,Guaynabo,MBA,14.00
+" $52,587.30 ",Yes,F,Guaynabo,MSc,14.00
+" $44,207.30 ",Yes,M,Bayamon,Bachelor,12.00
+" $45,437.80 ",Yes,F,Guaynabo,MSc,14.00
+" $52,419.50 ",No,M,Gurabo,MSc,17.00
+" $52,429.10 ",Yes,F,Caguas,Bachelor,17.00
+" $49,214.30 ",Yes,M,Gurabo,MBA,16.00
+" $48,968.80 ",Yes,M,Juncos,MBA,12.00
+" $47,336.90 ",Yes,M,Las Piedras,MBA,10.00
+" $45,130.30 ",No,F,Fajardo,Bachelor,9.00
+" $52,480.80 ",No,M,Cidra,MSc,18.00
+" $54,383.60 ",Yes,M,Barceloneta,MBA,20.00
+" $46,592.50 ",No,F,Caguas,Bachelor,17.00
+" $50,393.80 ",Yes,F,Humacao,MBA,19.00
+" $45,985.70 ",Yes,F,Guaynabo,MSc,14.00
+" $45,844.80 ",Yes,M,Carolina,Bachelor,18.00
+" $46,218.90 ",Yes,F,Humacao,MSc,19.00
+" $55,916.50 ",No,M,Gurabo,MSc,17.00
+" $52,079.90 ",Yes,F,Aguadilla,Bachelor,19.00
+" $45,742.70 ",No,F,Gurabo,MBA,18.00
+" $47,698.50 ",Yes,F,Fajardo,Bachelor,9.00
+" $57,277.70 ",No,F,Comerio,Bachelor,16.00
+" $46,137.40 ",Yes,M,Gurabo,MBA,18.00
+" $47,298.70 ",No,M,Juncos,MSc,15.00
+" $54,984.60 ",Yes,M,Gurabo,MBA,15.00
+" $50,915.10 ",Yes,F,Bayamon,MBA,12.00
+" $44,968.40 ",Yes,F,Ponce,Bachelor,19.00
+" $49,493.30 ",Yes,F,Ponce,MBA,15.00
+" $45,072.80 ",Yes,F,Canovanas,Bachelor,11.00
+" $51,944.00 ",Yes,M,Gurabo,MSc,17.00
+" $52,250.10 ",Yes,M,Gurabo,MSc,17.00
+" $50,472.60 ",No,F,Gurabo,Bachelor,15.00
+" $51,477.10 ",Yes,M,Cayey,MBA,12.00
+" $56,689.30 ",No,F,Ponce,MSc,13.00
+" $54,737.40 ",Yes,M,Camuy,Bachelor,16.00
+" $45,135.30 ",No,M,Ponce,MSc,13.00
+" $47,758.20 ",No,M,Caguas,Bachelor,16.00
+" $49,064.90 ",Yes,F,Guaynabo,MBA,14.00
+" $47,485.90 ",Yes,F,Ponce,MBA,15.00
+" $44,690.20 ",Yes,M,Guaynabo,MBA,12.00
+" $53,971.80 ",Yes,M,Cidra,MSc,18.00
+" $51,294.30 ",Yes,M,Ponce,MSc,13.00
+" $55,788.30 ",Yes,M,Isabela,MBA,8.00
+" $44,660.10 ",Yes,M,Gurabo,MBA,15.00
+" $61,159.10 ",No,M,Gurabo,MBA,20.00
+" $58,194.60 ",Yes,M,Carolina,MBA,8.00
+" $54,018.70 ",Yes,M,Las Piedras,Bachelor,20.00
+" $53,214.10 ",Yes,F,Isabela,MSc,17.00
+" $49,189.20 ",No,M,Las Piedras,MSc,10.00
+" $52,722.20 ",Yes,M,Coamo,Bachelor,21.00
+" $51,317.80 ",Yes,F,Aibonito,Bachelor,20.00
+" $48,398.50 ",No,F,Cidra,Bachelor,10.00
+" $51,059.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $47,441.90 ",Yes,M,Arecibo,MSc,14.00
+" $47,648.10 ",Yes,M,Fajardo,MBA,10.00
+" $52,057.30 ",Yes,M,Carolina,MSc,10.00
+" $50,904.40 ",Yes,F,Canovanas,Bachelor,11.00
+" $55,426.30 ",No,M,Carolina,Bachelor,10.00
+" $49,025.10 ",Yes,M,San Juan,MBA,14.00
+" $46,981.20 ",No,M,Isabela,Bachelor,8.00
+" $51,146.90 ",Yes,M,Cidra,MSc,18.00
+" $57,086.80 ",Yes,F,Canovanas,Bachelor,17.00
+" $48,118.70 ",No,M,Gurabo,MBA,20.00
+" $53,563.20 ",Yes,M,Gurabo,Bachelor,16.00
+" $52,875.70 ",Yes,F,San Juan,Bachelor,14.00
+" $48,243.20 ",Yes,F,Cayey,MSc,18.00
+" $53,533.40 ",Yes,M,Humacao,MSc,19.00
+" $44,231.40 ",Yes,M,Gurabo,MSc,17.00
+" $49,506.70 ",Yes,F,Guaynabo,MSc,14.00
+" $57,757.10 ",Yes,M,Gurabo,MBA,16.00
+" $50,064.90 ",No,M,Rio Grande,Bachelor,16.00
+" $52,959.80 ",Yes,M,Gurabo,MSc,15.00
+" $54,667.10 ",No,M,Bayamon,MBA,11.00
+" $53,782.60 ",Yes,F,Ponce,Bachelor,13.00
+" $44,818.00 ",Yes,F,Isabela,MSc,17.00
+" $48,310.90 ",No,M,Arecibo,MSc,21.00
+" $50,593.60 ",No,F,Junco,Bachelor,20.00
+" $51,764.90 ",Yes,F,Caguas,MBA,12.00
+" $55,008.70 ",Yes,F,Fajardo,Bachelor,9.00
+" $50,481.00 ",No,M,Isabela,MSc,17.00
+" $57,389.00 ",Yes,M,Toa Alta,Bachelor,17.00
+" $55,360.40 ",Yes,M,Arecibo,MSc,14.00
+" $43,113.90 ",Yes,M,Las Piedras,Bachelor,10.00
+" $51,873.30 ",No,M,Gurabo,MBA,18.00
+" $49,791.70 ",No,M,Humacao,MBA,18.00
+" $51,768.90 ",No,M,Carolina,Bachelor,10.00
+" $55,808.60 ",Yes,M,Camuy,Bachelor,16.00
+" $47,793.00 ",Yes,M,Carolina,Bachelor,10.00
+" $57,565.70 ",Yes,F,Canovanas,Bachelor,11.00
+" $55,751.30 ",Yes,F,Guaynabo,MBA,14.00
+" $53,606.30 ",Yes,M,Bayamon,MBA,11.00
+" $47,372.50 ",Yes,M,Gurabo,MBA,15.00
+" $44,321.80 ",No,M,Rio Grande,Bachelor,16.00
+" $47,443.10 ",Yes,F,Ponce,Bachelor,13.00
+" $44,979.70 ",Yes,M,Bayamon,MBA,12.00
+" $53,895.70 ",Yes,M,Bayamon,MBA,11.00
+" $47,973.00 ",No,F,Junco,Bachelor,20.00
+" $53,062.60 ",Yes,M,Carolina,MBA,12.00
+" $55,180.20 ",Yes,M,Guayama,MBA,20.00
+" $45,587.70 ",No,M,Barceloneta,MBA,20.00
+" $55,394.10 ",No,M,Gurabo,MBA,18.00
+" $51,408.20 ",Yes,M,Isabela,Bachelor,18.00
+" $59,151.70 ",Yes,F,Ponce,Bachelor,15.00
+" $48,973.90 ",Yes,M,Canovanas,Bachelor,11.00
+" $49,212.40 ",Yes,M,Guaynabo,MBA,12.00
+" $47,393.50 ",No,F,Bayamon,MSc,12.00
+" $61,778.60 ",Yes,M,Las Piedras,Bachelor,10.00
+" $51,016.90 ",Yes,M,Gurabo,MSc,17.00
+" $57,212.70 ",Yes,M,Arecibo,MSc,21.00
+" $52,702.80 ",Yes,F,Guaynabo,MSc,14.00
+" $51,409.10 ",Yes,F,Caguas,MBA,8.00
+" $49,294.90 ",Yes,F,Las Piedras,MSc,11.00
+" $55,145.00 ",Yes,M,Cidra,MSc,18.00
+" $51,712.60 ",Yes,M,Las Piedras,MBA,10.00
+" $48,290.10 ",No,F,Juncos,Bachelor,8.00
+" $48,037.30 ",No,F,Fajardo,Bachelor,9.00
+" $52,003.30 ",Yes,M,Toa Alta,Bachelor,17.00
+" $52,786.00 ",No,F,Caguas,Bachelor,17.00
+" $50,141.90 ",Yes,F,Bayamon,MBA,12.00
+" $50,850.80 ",No,M,San Juan,Bachelor,14.00
+" $56,592.00 ",No,M,Isabela,MSc,8.00
+" $54,403.00 ",Yes,F,Las Piedras,MSc,15.00
+" $53,226.40 ",No,M,Arecibo,MSc,14.00
+" $50,264.30 ",No,M,Carolina,MSc,14.00
+" $51,468.80 ",Yes,F,Hatillo,MBA,20.00
+" $54,006.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $55,513.50 ",Yes,F,Junco,Bachelor,20.00
+" $53,142.60 ",Yes,F,San Juan,Bachelor,19.00
+" $60,841.40 ",Yes,M,Gurabo,Bachelor,16.00
+" $44,399.90 ",Yes,M,Gurabo,MSc,17.00
+" $51,842.10 ",Yes,M,Gurabo,MBA,20.00
+" $49,820.70 ",Yes,M,Guaynabo,MSc,14.00
+" $54,186.20 ",Yes,M,Gurabo,MSc,17.00
+" $50,778.00 ",Yes,M,Carolina,MBA,14.00
+" $50,754.60 ",Yes,M,Guayama,MBA,20.00
+" $47,842.10 ",Yes,M,Las Piedras,Bachelor,20.00
+" $45,581.90 ",Yes,M,Comerio,Bachelor,16.00
+" $60,642.10 ",Yes,M,Gurabo,Bachelor,15.00
+" $45,990.10 ",No,F,Ponce,MBA,15.00
+" $55,668.80 ",Yes,M,Gurabo,MSc,17.00
+" $52,392.70 ",Yes,M,Guayama,MBA,20.00
+" $44,916.20 ",No,M,Guaynabo,MBA,16.00
+" $49,653.80 ",Yes,F,Bayamon,MBA,12.00
+" $55,688.80 ",Yes,F,Hatillo,Bachelor,8.00
+" $48,900.70 ",Yes,F,Guaynabo,MBA,14.00
+" $53,283.40 ",No,M,Arecibo,MSc,14.00
+" $56,387.90 ",Yes,M,Barceloneta,MSc,18.00
+" $52,325.10 ",Yes,M,Gurabo,MSc,17.00
+" $54,362.30 ",Yes,F,San Juan,Bachelor,19.00
+" $54,772.40 ",Yes,F,Aguadilla,Bachelor,19.00
+" $46,193.40 ",No,M,Guaynabo,MBA,12.00
+" $53,799.70 ",Yes,M,Bayamon,MBA,11.00
+" $48,332.00 ",No,M,Gurabo,MBA,15.00
+" $57,506.40 ",Yes,F,Humacao,MBA,19.00
+" $55,264.20 ",Yes,M,Humacao,Bachelor,16.00
+" $51,632.60 ",Yes,M,Carolina,MSc,14.00
+" $59,978.60 ",No,M,Isabela,MBA,12.00
+" $40,990.30 ",No,M,Isabela,Bachelor,8.00
+" $45,137.70 ",No,F,Hatillo,MBA,20.00
+" $43,827.20 ",Yes,M,Carolina,MBA,10.00
+" $55,455.00 ",No,M,Carolina,MSc,10.00
+" $47,860.70 ",Yes,F,Caguas,MSc,15.00
+" $49,311.40 ",Yes,F,Guaynabo,MSc,14.00
+" $56,117.20 ",Yes,F,Carolina,MBA,12.00
+" $48,522.10 ",Yes,M,Ponce,MBA,12.00
+" $52,448.30 ",No,F,Bayamon,MBA,12.00
+" $51,447.00 ",Yes,M,Fajardo,Bachelor,16.00
+" $52,748.60 ",No,M,Gurabo,MBA,10.00
+" $54,152.20 ",Yes,M,Bayamon,MSc,11.00
+" $54,035.80 ",Yes,F,Caguas,Bachelor,17.00
+" $48,672.40 ",No,M,Cidra,MSc,18.00
+" $47,167.00 ",No,M,Rio Grande,Bachelor,9.00
+" $51,505.40 ",No,M,Humacao,MSc,19.00
+" $52,177.50 ",Yes,M,Gurabo,MSc,15.00
+" $51,308.60 ",No,F,Guaynabo,MBA,14.00
+" $51,377.30 ",No,F,Toa Baja,Bachelor,17.00
+" $44,406.70 ",Yes,F,Guaynabo,MSc,14.00
+" $54,197.10 ",Yes,M,Canovanas,Bachelor,11.00
+" $56,373.40 ",No,F,Guaynabo,MSc,14.00
+" $52,944.20 ",Yes,F,Canovanas,Bachelor,11.00
+" $55,733.20 ",Yes,M,Las Piedras,MBA,10.00
+" $51,265.90 ",Yes,M,Barceloneta,MSc,18.00
+" $56,880.20 ",Yes,M,Carolina,MSc,10.00
+" $50,130.10 ",Yes,M,Aguadilla,Bachelor,19.00
+" $53,986.60 ",Yes,M,Gurabo,Bachelor,16.00
+" $53,480.70 ",Yes,M,Carolina,MSc,10.00
+" $55,276.50 ",Yes,M,Cayey,MBA,12.00
+" $44,994.20 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $48,378.10 ",No,F,Comerio,Bachelor,16.00
+" $53,873.10 ",Yes,M,Toa Alta,Bachelor,17.00
+" $48,322.60 ",Yes,M,Bayamon,MBA,12.00
+" $51,360.40 ",Yes,F,Las Piedras,MBA,14.00
+" $54,991.60 ",Yes,M,Guaynabo,MBA,12.00
+" $57,641.90 ",Yes,F,Las Piedras,MBA,14.00
+" $52,620.00 ",Yes,F,Humacao,MSc,19.00
+" $58,950.90 ",Yes,F,Guayama,Bachelor,20.00
+" $53,292.20 ",No,M,Ponce,MSc,13.00
+" $44,714.00 ",Yes,M,Gurabo,Bachelor,15.00
+" $47,518.90 ",No,M,Juncos,MSc,15.00
+" $47,984.20 ",No,M,Guayama,MBA,20.00
+" $43,585.80 ",Yes,F,Ponce,MBA,15.00
+" $47,779.70 ",Yes,F,Isabela,Bachelor,18.00
+" $52,927.10 ",No,F,Ponce,MSc,13.00
+" $44,770.90 ",Yes,F,Guaynabo,MSc,14.00
+" $52,088.20 ",No,F,Hatillo,Bachelor,8.00
+" $59,792.90 ",Yes,F,Ponce,MSc,8.00
+" $58,237.40 ",Yes,M,Gurabo,MBA,16.00
+" $47,210.90 ",Yes,F,San Juan,Bachelor,20.00
+" $45,070.20 ",No,M,Guayama,MBA,20.00
+" $49,149.80 ",Yes,M,Cayey,MBA,12.00
+" $44,928.40 ",Yes,F,Ponce,Bachelor,15.00
+" $51,959.90 ",No,M,Carolina,Bachelor,10.00
+" $56,819.70 ",Yes,F,Guaynabo,MSc,14.00
+" $49,684.20 ",Yes,M,Gurabo,MSc,17.00
+" $50,113.40 ",No,F,Salinas,MBA,12.00
+" $53,869.60 ",Yes,M,Gurabo,MBA,20.00
+" $51,390.90 ",Yes,F,Ponce,MSc,8.00
+" $50,961.20 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $53,882.80 ",Yes,M,Bayamon,Bachelor,12.00
+" $53,884.60 ",Yes,M,Gurabo,MSc,15.00
+" $49,863.30 ",No,F,Cayey,Bachelor,18.00
+" $46,604.00 ",No,M,Guayama,MBA,20.00
+" $45,314.80 ",No,F,Guaynabo,MBA,14.00
+" $52,306.90 ",Yes,M,Arecibo,MBA,10.00
+" $54,989.90 ",No,M,Las Piedras,MSc,10.00
+" $52,793.90 ",No,M,Cidra,MSc,18.00
+" $48,705.80 ",Yes,M,Guaynabo,MBA,12.00
+" $41,198.80 ",Yes,F,Juncos,MBA,12.00
+" $54,458.00 ",No,M,Las Piedras,MBA,10.00
+" $50,105.60 ",No,M,Juncos,MBA,12.00
+" $49,402.20 ",Yes,M,Utuado,MBA,10.00
+" $54,626.90 ",Yes,F,Ponce,Bachelor,18.00
+" $48,118.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $56,005.30 ",No,M,Carolina,MBA,10.00
+" $50,374.50 ",No,M,Arecibo,MBA,10.00
+" $54,430.50 ",Yes,M,Arecibo,MSc,14.00
+" $46,509.70 ",Yes,M,Guaynabo,MBA,12.00
+" $50,594.90 ",Yes,F,Arecibo,MSc,21.00
+" $56,435.80 ",Yes,M,Carolina,Bachelor,17.00
+" $49,787.50 ",No,M,Gurabo,MBA,15.00
+" $61,841.70 ",Yes,M,Gurabo,MBA,16.00
+" $53,452.50 ",No,F,Humacao,MSc,19.00
+" $55,701.10 ",Yes,M,Bayamon,MBA,12.00
+" $46,543.70 ",No,F,Ponce,MBA,15.00
+" $44,712.50 ",No,F,Carolina,MSc,10.00
+" $58,936.40 ",Yes,M,Guaynabo,MBA,12.00
+" $51,633.60 ",Yes,M,San Juan,Bachelor,14.00
+" $50,615.80 ",Yes,M,Carolina,MSc,14.00
+" $46,295.00 ",Yes,F,Canovanas,Bachelor,11.00
+" $53,545.10 ",Yes,M,Arecibo,MSc,14.00
+" $56,986.60 ",Yes,F,Fajardo,Bachelor,9.00
+" $55,160.80 ",Yes,M,Gurabo,Bachelor,16.00
+" $51,632.30 ",Yes,M,Guayama,MBA,20.00
+" $46,371.40 ",No,M,Isabela,Bachelor,18.00
+" $50,877.90 ",Yes,F,San Juan,Bachelor,19.00
+" $53,685.50 ",No,F,Carolina,Bachelor,11.00
+" $51,722.70 ",No,F,Las Piedras,MBA,14.00
+" $49,527.30 ",Yes,M,Gurabo,MSc,15.00
+" $50,474.20 ",No,M,Isabela,MSc,8.00
+" $52,264.00 ",No,F,Ponce,MBA,12.00
+" $46,817.40 ",No,M,Arecibo,MSc,17.00
+" $55,671.20 ",Yes,F,Hatillo,Bachelor,19.00
+" $56,412.90 ",No,M,Rio Grande,Bachelor,9.00
+" $51,977.90 ",Yes,F,Las Piedras,MBA,20.00
+" $49,753.20 ",Yes,F,Hatillo,Bachelor,19.00
+" $60,496.60 ",Yes,M,Guayama,MBA,20.00
+" $48,835.10 ",No,M,Gurabo,MBA,15.00
+" $44,694.70 ",No,F,Guaynabo,MBA,14.00
+" $58,154.60 ",Yes,M,Arecibo,MBA,10.00
+" $47,057.70 ",No,F,Bayamon,MSc,11.00
+" $47,991.50 ",No,F,Canovanas,Bachelor,11.00
+" $53,153.60 ",Yes,M,Arecibo,MSc,17.00
+" $57,319.20 ",No,M,Rio Grande,Bachelor,9.00
+" $52,677.20 ",Yes,F,Hatillo,Bachelor,19.00
+" $54,616.40 ",Yes,M,Juncos,MSc,15.00
+" $55,858.10 ",Yes,M,Bayamon,MSc,12.00
+" $50,200.30 ",Yes,F,Las Piedras,MBA,15.00
+" $48,739.70 ",Yes,M,Carolina,MBA,10.00
+" $48,491.40 ",Yes,M,Ponce,MSc,13.00
+" $50,264.30 ",No,M,Las Piedras,Bachelor,10.00
+" $47,355.30 ",Yes,F,Arecibo,MSc,16.00
+" $59,148.50 ",Yes,M,Isabela,MSc,8.00
+" $55,264.60 ",No,M,Carolina,MBA,14.00
+" $57,122.90 ",Yes,F,Humacao,MBA,19.00
+" $51,362.20 ",Yes,M,Fajardo,MBA,10.00
+" $49,845.00 ",No,M,Isabela,MSc,8.00
+" $56,873.50 ",No,F,Caguas,MSc,15.00
+" $55,468.80 ",Yes,F,Isabela,Bachelor,18.00
+" $51,594.60 ",No,F,Ponce,MBA,15.00
+" $49,558.00 ",Yes,M,Carolina,MBA,12.00
+" $49,219.20 ",Yes,F,Caguas,Bachelor,17.00
+" $57,399.30 ",No,M,Barceloneta,MBA,18.00
+" $47,560.80 ",No,M,Juncos,MBA,12.00
+" $56,954.90 ",No,M,Carolina,MBA,10.00
+" $50,421.90 ",No,M,Arecibo,MSc,17.00
+" $54,233.90 ",No,F,Isabela,MSc,8.00
+" $53,746.20 ",Yes,M,Carolina,MBA,10.00
+" $46,223.90 ",No,M,Gurabo,MSc,15.00
+" $54,430.10 ",No,F,Junco,Bachelor,20.00
+" $52,496.60 ",No,F,Barceloneta,MBA,12.00
+" $52,981.80 ",No,M,Ponce,MSc,13.00
+" $52,039.50 ",Yes,F,Isabela,Bachelor,8.00
+" $57,161.60 ",Yes,F,Comerio,Bachelor,16.00
+" $54,220.40 ",Yes,F,Fajardo,Bachelor,9.00
+" $58,506.10 ",Yes,M,Arecibo,MSc,21.00
+" $53,462.40 ",Yes,F,Las Piedras,MSc,11.00
+" $48,467.00 ",No,F,Las Piedras,MSc,11.00
+" $47,974.00 ",No,M,Las Piedras,MBA,10.00
+" $51,897.40 ",Yes,F,Isabela,MSc,17.00
+" $47,596.90 ",Yes,M,Carolina,MSc,10.00
+" $45,408.10 ",No,F,Ponce,MSc,8.00
+" $55,773.00 ",Yes,F,Hatillo,Bachelor,19.00
+" $53,509.00 ",Yes,M,Coamo,Bachelor,21.00
+" $54,691.10 ",No,F,Ponce,Bachelor,19.00
+" $47,677.10 ",No,F,Humacao,MBA,19.00
+" $44,769.50 ",Yes,M,Juncos,MSc,15.00
+" $45,084.10 ",No,F,Humacao,MSc,19.00
+" $55,665.90 ",Yes,F,Guaynabo,MSc,14.00
+" $56,120.40 ",Yes,M,Bayamon,MBA,11.00
+" $50,504.30 ",Yes,F,Juncos,MSc,15.00
+" $49,974.30 ",No,F,San Juan,Bachelor,20.00
+" $47,320.20 ",No,F,Guaynabo,MSc,14.00
+" $52,299.80 ",No,F,Guayama,MBA,20.00
+" $55,352.30 ",No,F,Guaynabo,MSc,14.00
+" $52,650.90 ",No,F,Junco,Bachelor,20.00
+" $44,355.10 ",Yes,F,Rio Grande,Bachelor,9.00
+" $51,070.90 ",Yes,M,Gurabo,MSc,17.00
+" $52,504.10 ",Yes,M,Humacao,MSc,19.00
+" $50,484.90 ",No,F,Gurabo,Bachelor,10.00
+" $53,655.60 ",Yes,M,Arecibo,MSc,17.00
+" $50,900.00 ",Yes,M,Guaynabo,MBA,12.00
+" $47,911.10 ",Yes,M,Carolina,Bachelor,10.00
+" $47,972.00 ",Yes,M,Arecibo,MSc,14.00
+" $53,896.10 ",Yes,M,Toa Alta,Bachelor,17.00
+" $46,793.80 ",Yes,F,Guaynabo,MSc,14.00
+" $53,855.40 ",Yes,F,Fajardo,Bachelor,16.00
+" $55,137.70 ",No,M,Aguadilla,Bachelor,19.00
+" $49,643.40 ",Yes,F,Hatillo,Bachelor,8.00
+" $55,863.70 ",No,M,Carolina,MSc,10.00
+" $50,200.00 ",Yes,M,Bayamon,MBA,11.00
+" $48,447.80 ",No,M,Juncos,MSc,15.00
+" $49,657.30 ",No,M,San Juan,MBA,8.00
+" $48,565.50 ",No,M,Cidra,Bachelor,10.00
+" $47,482.00 ",Yes,F,Ponce,MBA,15.00
+" $46,094.00 ",Yes,M,Carolina,MBA,14.00
+" $45,008.60 ",Yes,F,Humacao,MSc,19.00
+" $43,146.00 ",Yes,F,Fajardo,Bachelor,9.00
+" $50,465.40 ",Yes,F,Caguas,Bachelor,17.00
+" $53,031.90 ",Yes,M,Humacao,MSc,19.00
+" $48,669.50 ",Yes,M,San Juan,MBA,14.00
+" $55,466.50 ",No,M,Gurabo,Bachelor,16.00
+" $51,641.80 ",No,F,Isabela,MSc,8.00
+" $52,458.80 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $48,786.60 ",No,M,Barceloneta,MBA,18.00
+" $49,918.10 ",No,F,Ponce,MBA,8.00
+" $49,486.00 ",No,M,Arecibo,MSc,14.00
+" $52,374.40 ",No,M,Guaynabo,MBA,12.00
+" $47,925.40 ",No,F,Ponce,Bachelor,13.00
+" $50,432.30 ",Yes,F,Cayey,Bachelor,18.00
+" $56,811.10 ",Yes,F,Ponce,MBA,15.00
+" $54,707.70 ",Yes,M,Juncos,MSc,15.00
+" $44,457.10 ",No,F,Barceloneta,MBA,12.00
+" $51,502.60 ",Yes,M,Bayamon,Bachelor,11.00
+" $59,758.70 ",No,M,Barceloneta,MBA,18.00
+" $61,104.30 ",No,M,Carolina,Bachelor,18.00
+" $54,658.50 ",No,M,Isabela,MSc,8.00
+" $45,814.50 ",Yes,M,Gurabo,MBA,16.00
+" $48,789.50 ",Yes,M,Carolina,Bachelor,10.00
+" $52,568.00 ",No,M,Carolina,MBA,10.00
+" $56,400.10 ",No,M,Isabela,MSc,8.00
+" $55,980.80 ",Yes,M,Gurabo,Bachelor,16.00
+" $54,549.90 ",Yes,M,Gurabo,Bachelor,16.00
+" $53,371.20 ",No,M,Juncos,MSc,15.00
+" $60,818.50 ",No,M,Gurabo,MBA,16.00
+" $52,185.50 ",Yes,F,Huamacao,Bachelor,21.00
+" $48,002.60 ",No,M,Carolina,Bachelor,18.00
+" $50,440.80 ",No,M,Bayamon,MBA,11.00
+" $49,987.90 ",No,F,Guaynabo,MSc,14.00
+" $57,683.90 ",Yes,M,Carolina,MBA,10.00
+" $55,930.30 ",Yes,M,Hatillo,Bachelor,18.00
+" $45,831.60 ",No,F,Ponce,MSc,18.00
+" $54,271.30 ",Yes,M,San Juan,MBA,8.00
+" $56,035.80 ",No,M,Arecibo,MBA,10.00
+" $44,435.40 ",Yes,M,Fajardo,Bachelor,9.00
+" $54,742.90 ",Yes,M,Gurabo,MBA,16.00
+" $51,192.20 ",Yes,M,Guaynabo,MSc,14.00
+" $50,160.60 ",No,F,Hatillo,Bachelor,8.00
+" $53,579.00 ",Yes,M,Carolina,MSc,14.00
+" $56,642.80 ",No,F,Fajardo,Bachelor,9.00
+" $53,327.60 ",Yes,F,Humacao,MSc,19.00
+" $53,432.90 ",Yes,M,Gurabo,Bachelor,16.00
+" $44,360.30 ",No,M,San Juan,Bachelor,14.00
+" $50,673.40 ",Yes,M,San Juan,Bachelor,14.00
+" $51,511.20 ",Yes,F,Juncos,MSc,15.00
+" $53,279.80 ",Yes,M,Hatillo,Bachelor,18.00
+" $46,201.70 ",No,F,Fajardo,Bachelor,9.00
+" $51,414.40 ",No,F,Guaynabo,MSc,14.00
+" $52,740.70 ",Yes,F,Toa Baja,Bachelor,17.00
+" $49,319.60 ",No,M,Gurabo,MBA,16.00
+" $41,492.60 ",Yes,M,Arecibo,MSc,14.00
+" $51,555.40 ",No,M,Gurabo,MSc,15.00
+" $51,350.20 ",No,M,Comerio,Bachelor,16.00
+" $54,220.70 ",Yes,F,Guaynabo,MSc,14.00
+" $45,262.70 ",Yes,F,Arecibo,MSc,21.00
+" $50,820.50 ",No,F,Bayamon,MBA,12.00
+" $50,429.70 ",Yes,F,Arecibo,MSc,16.00
+" $52,896.90 ",Yes,M,Hatillo,Bachelor,19.00
+" $58,070.40 ",No,M,Utuado,MBA,10.00
+" $49,985.50 ",No,M,Bayamon,Bachelor,11.00
+" $46,576.50 ",Yes,F,Loiza,Bachelor,11.00
+" $51,462.30 ",No,M,Ponce,MSc,13.00
+" $57,396.50 ",Yes,M,Gurabo,Bachelor,16.00
+" $53,612.70 ",Yes,M,Isabela,MSc,8.00
+" $49,728.30 ",Yes,F,Caguas,MBA,8.00
+" $58,272.20 ",Yes,M,Ponce,MSc,13.00
+" $53,166.20 ",Yes,F,Bayamon,MBA,10.00
+" $51,766.00 ",Yes,M,Juncos,MSc,15.00
+" $49,612.50 ",Yes,M,Comerio,Bachelor,16.00
+" $53,880.70 ",No,F,Canovanas,Bachelor,11.00
+" $55,479.30 ",No,F,Cidra,Bachelor,10.00
+" $48,806.20 ",No,M,Ponce,MBA,12.00
+" $54,928.50 ",Yes,M,Gurabo,MSc,17.00
+" $46,317.30 ",No,F,Guaynabo,MBA,14.00
+" $49,122.20 ",No,M,Isabela,MSc,8.00
+" $51,346.50 ",No,F,Isabela,MSc,8.00
+" $50,135.50 ",No,F,Barceloneta,MBA,12.00
+" $54,024.80 ",Yes,F,Guayama,Bachelor,20.00
+" $49,134.10 ",Yes,M,Fajardo,MBA,10.00
+" $51,497.10 ",No,M,Ponce,MSc,13.00
+" $52,795.60 ",Yes,F,Guayama,MBA,20.00
+" $50,173.60 ",No,M,Gurabo,MSc,15.00
+" $54,813.60 ",No,M,Guaynabo,MBA,12.00
+" $51,767.70 ",No,M,Gurabo,MBA,12.00
+" $54,293.30 ",Yes,M,Guaynabo,MBA,16.00
+" $48,331.60 ",No,M,Bayamon,MBA,11.00
+" $48,191.60 ",No,F,Fajardo,Bachelor,16.00
+" $51,048.50 ",No,M,San Juan,MBA,14.00
+" $43,904.30 ",No,M,Toa Baja,Bachelor,17.00
+" $52,586.40 ",Yes,M,Bayamon,MSc,12.00
+" $50,079.70 ",No,M,San Juan,Bachelor,14.00
+" $53,672.60 ",Yes,M,Carolina,MBA,14.00
+" $49,569.50 ",No,M,Isabela,MBA,12.00
+" $49,793.10 ",Yes,F,Ponce,MBA,12.00
+" $46,482.10 ",Yes,F,Carolina,MBA,12.00
+" $50,680.70 ",Yes,M,Arecibo,MSc,14.00
+" $53,890.80 ",Yes,M,Barceloneta,MBA,20.00
+" $49,265.60 ",No,M,Las Piedras,MSc,10.00
+" $52,994.80 ",Yes,F,Humacao,MBA,19.00
+" $55,260.70 ",Yes,F,Camuy,Bachelor,19.00
+" $51,418.70 ",No,M,Toa Alta,Bachelor,17.00
+" $55,892.00 ",No,F,Guaynabo,MBA,12.00
+" $50,237.80 ",Yes,F,Barceloneta,MBA,12.00
+" $53,161.00 ",Yes,M,Gurabo,Bachelor,16.00
+" $52,839.70 ",Yes,F,Gurabo,MBA,18.00
+" $50,077.70 ",No,M,Carolina,MSc,10.00
+" $54,286.00 ",No,M,Bayamon,MBA,11.00
+" $49,065.30 ",No,M,Arecibo,MSc,14.00
+" $46,716.40 ",Yes,F,San Juan,Bachelor,14.00
+" $57,582.70 ",Yes,F,Arecibo,MBA,10.00
+" $52,210.80 ",No,F,Las Piedras,MBA,12.00
+" $52,878.60 ",Yes,M,Las Piedras,MBA,10.00
+" $56,074.90 ",Yes,M,Las Piedras,MBA,10.00
+" $53,529.10 ",Yes,F,San Juan,Bachelor,14.00
+" $48,368.30 ",Yes,M,Carolina,Bachelor,10.00
+" $46,174.30 ",Yes,M,Rio Grande,Bachelor,9.00
+" $51,003.20 ",Yes,M,Gurabo,MBA,16.00
+" $52,211.10 ",No,M,Fajardo,Bachelor,9.00
+" $46,678.00 ",Yes,F,Guaynabo,MSc,14.00
+" $51,885.50 ",No,M,San Juan,MSc,14.00
+" $60,855.90 ",No,F,Humacao,MBA,19.00
+" $51,260.90 ",Yes,F,Juncos,MSc,15.00
+" $50,799.90 ",Yes,F,Isabela,MSc,18.00
+" $53,310.20 ",No,F,Hatillo,Bachelor,8.00
+" $49,774.90 ",No,M,Ponce,MSc,13.00
+" $59,459.10 ",Yes,M,Bayamon,Bachelor,11.00
+" $50,912.90 ",No,F,Ponce,Bachelor,19.00
+" $49,962.60 ",No,M,Las Piedras,MSc,10.00
+" $54,461.50 ",Yes,M,Las Piedras,MBA,10.00
+" $49,151.80 ",No,M,Barceloneta,MBA,18.00
+" $47,923.90 ",No,F,San Juan,Bachelor,20.00
+" $57,002.60 ",Yes,M,Gurabo,MSc,17.00
+" $49,175.50 ",No,M,Carolina,MBA,10.00
+" $46,155.90 ",No,F,Caguas,MSc,15.00
+" $48,933.10 ",Yes,F,Las Piedras,MSc,15.00
+" $48,565.00 ",Yes,M,Gurabo,MSc,15.00
+" $44,700.60 ",No,F,San Juan,Bachelor,19.00
+" $49,886.50 ",Yes,F,Canovanas,Bachelor,11.00
+" $50,218.60 ",No,F,Junco,Bachelor,20.00
+" $58,382.90 ",Yes,M,Fajardo,MBA,10.00
+" $53,332.50 ",Yes,M,Gurabo,MSc,15.00
+" $49,727.60 ",Yes,F,Guaynabo,MSc,14.00
+" $50,422.50 ",No,F,Guaynabo,MBA,12.00
+" $45,560.20 ",Yes,F,Guaynabo,MSc,14.00
+" $50,458.60 ",No,F,Fajardo,Bachelor,9.00
+" $52,152.30 ",No,M,Gurabo,MSc,15.00
+" $49,544.60 ",No,F,Carolina,MSc,10.00
+" $51,110.20 ",Yes,M,Isabela,MBA,8.00
+" $55,958.10 ",No,F,Ponce,MBA,18.00
+" $53,528.70 ",Yes,M,Carolina,MSc,10.00
+" $51,814.20 ",Yes,F,Ponce,MBA,12.00
+" $48,464.40 ",No,F,Caguas,MBA,8.00
+" $49,574.50 ",Yes,F,Humacao,MBA,19.00
+" $53,989.40 ",No,M,Arecibo,MSc,21.00
+" $49,587.80 ",Yes,F,Isabela,Bachelor,18.00
+" $53,024.50 ",Yes,M,Carolina,MSc,10.00
+" $50,811.70 ",No,F,Fajardo,Bachelor,9.00
+" $56,217.00 ",Yes,M,Ponce,MSc,13.00
+" $53,323.30 ",Yes,F,Camuy,Bachelor,19.00
+" $46,250.70 ",Yes,F,San Juan,Bachelor,19.00
+" $54,570.70 ",Yes,M,Bayamon,Bachelor,12.00
+" $50,990.30 ",Yes,M,Carolina,MSc,10.00
+" $51,504.40 ",Yes,F,Hatillo,Bachelor,19.00
+" $44,652.50 ",Yes,F,Caguas,MBA,12.00
+" $55,346.10 ",Yes,F,San Juan,Bachelor,19.00
+" $49,512.50 ",Yes,F,Caguas,MBA,12.00
+" $55,451.40 ",Yes,M,Cidra,MSc,18.00
+" $57,076.10 ",Yes,M,Guaynabo,MSc,14.00
+" $54,192.40 ",Yes,M,Humacao,MSc,19.00
+" $54,340.70 ",Yes,F,Camuy,Bachelor,19.00
+" $58,893.40 ",Yes,M,Arecibo,MSc,17.00
+" $50,388.90 ",Yes,M,Carolina,Bachelor,10.00
+" $49,094.30 ",Yes,M,Cidra,MSc,18.00
+" $52,519.00 ",Yes,M,Las Piedras,MSc,15.00
+" $54,408.70 ",Yes,F,Guaynabo,MSc,14.00
+" $47,591.00 ",Yes,M,Ponce,MSc,12.00
+" $44,104.00 ",Yes,M,Barceloneta,MBA,18.00
+" $52,631.60 ",Yes,F,Ponce,Bachelor,19.00
+" $49,740.20 ",No,M,Hatillo,Bachelor,18.00
+" $52,577.10 ",No,M,Gurabo,MSc,15.00
+" $58,329.70 ",Yes,F,Cayey,MSc,18.00
+" $48,446.50 ",Yes,F,Ponce,Bachelor,19.00
+" $52,042.60 ",No,M,Cayey,MBA,12.00
+" $53,834.60 ",Yes,M,Canovanas,Bachelor,11.00
+" $51,859.80 ",Yes,M,Ponce,Bachelor,19.00
+" $60,699.20 ",Yes,M,Arecibo,MSc,14.00
+" $56,965.20 ",Yes,M,Aguadilla,Bachelor,19.00
+" $55,253.60 ",No,F,Juncos,Bachelor,8.00
+" $48,702.90 ",No,M,Humacao,MSc,19.00
+" $53,988.70 ",No,F,Ponce,MBA,15.00
+" $55,581.30 ",Yes,M,Barceloneta,MBA,18.00
+" $53,117.20 ",Yes,M,Humacao,MBA,18.00
+" $56,290.10 ",Yes,M,Cidra,MSc,18.00
+" $52,966.10 ",No,M,Arecibo,MSc,14.00
+" $56,017.90 ",Yes,F,Guaynabo,Bachelor,13.00
+" $59,098.20 ",Yes,M,Arecibo,MBA,10.00
+" $51,009.40 ",Yes,M,Isabela,MBA,12.00
+" $56,124.70 ",No,F,Isabela,MSc,18.00
+" $48,063.70 ",No,F,Ponce,Bachelor,19.00
+" $52,086.70 ",Yes,M,Las Piedras,MBA,10.00
+" $56,723.60 ",Yes,M,Gurabo,MSc,17.00
+" $47,435.80 ",Yes,M,Carolina,MSc,10.00
+" $52,692.50 ",Yes,M,Bayamon,MBA,12.00
+" $45,886.70 ",Yes,F,Humacao,MBA,19.00
+" $46,682.90 ",No,F,Hatillo,Bachelor,19.00
+" $48,725.30 ",No,F,Isabela,MSc,8.00
+" $56,629.70 ",Yes,M,Humacao,MBA,18.00
+" $54,488.40 ",No,M,Gurabo,MBA,16.00
+" $52,865.60 ",Yes,M,Gurabo,MSc,15.00
+" $52,435.00 ",Yes,M,Gurabo,MBA,16.00
+" $48,379.80 ",Yes,M,Guaynabo,MSc,14.00
+" $55,448.60 ",Yes,F,Guaynabo,MSc,14.00
+" $44,129.30 ",Yes,M,Humacao,MSc,19.00
+" $49,947.30 ",No,M,San Juan,Bachelor,14.00
+" $55,724.90 ",Yes,M,Juncos,MSc,15.00
+" $53,559.50 ",No,M,Isabela,MSc,8.00
+" $49,826.90 ",No,F,Ponce,Bachelor,18.00
+" $49,187.70 ",Yes,M,Rio Grande,Bachelor,9.00
+" $55,940.50 ",No,F,Camuy,Bachelor,19.00
+" $49,260.00 ",Yes,F,Guaynabo,MSc,14.00
+" $55,356.40 ",No,M,Humacao,MSc,19.00
+" $51,012.90 ",No,F,Gurabo,Bachelor,10.00
+" $51,673.10 ",Yes,M,Isabela,MBA,12.00
+" $47,974.00 ",No,M,Bayamon,MBA,12.00
+" $58,807.10 ",No,F,Junco,Bachelor,20.00
+" $53,734.90 ",Yes,F,Hatillo,Bachelor,8.00
+" $51,823.10 ",Yes,M,Caguas,MBA,10.00
+" $46,442.20 ",No,M,Arecibo,MSc,17.00
+" $48,034.50 ",No,M,Bayamon,MBA,11.00
+" $49,183.90 ",No,F,Guaynabo,MBA,14.00
+" $47,404.30 ",Yes,F,Las Piedras,MSc,10.00
+" $50,879.80 ",Yes,M,Juncos,MBA,12.00
+" $53,189.80 ",Yes,F,Isabela,MSc,17.00
+" $55,541.90 ",Yes,F,Ponce,MBA,8.00
+" $53,739.10 ",Yes,M,Bayamon,Bachelor,12.00
+" $50,459.60 ",No,M,Humacao,MSc,18.00
+" $44,924.30 ",Yes,M,Fajardo,MBA,10.00
+" $53,862.70 ",Yes,M,Gurabo,MBA,15.00
+" $55,003.20 ",Yes,M,Ponce,MBA,15.00
+" $59,426.30 ",Yes,M,Toa Baja,Bachelor,17.00
+" $51,513.60 ",Yes,M,San Juan,Bachelor,14.00
+" $54,729.00 ",Yes,F,Guayama,MBA,20.00
+" $52,935.30 ",Yes,M,Fajardo,MBA,10.00
+" $50,487.80 ",Yes,F,Carolina,MBA,12.00
+" $41,187.40 ",Yes,M,Gurabo,MBA,16.00
+" $41,270.00 ",Yes,M,Gurabo,Bachelor,15.00
+" $47,769.50 ",No,M,Bayamon,MBA,11.00
+" $56,815.10 ",No,F,Carolina,MSc,10.00
+" $56,992.20 ",Yes,F,Arecibo,MSc,16.00
+" $50,705.30 ",Yes,F,Rio Grande,Bachelor,9.00
+" $48,624.90 ",No,F,Guaynabo,MBA,14.00
+" $52,059.70 ",Yes,M,Gurabo,MBA,15.00
+" $49,604.90 ",No,M,Rio Grande,Bachelor,16.00
+" $51,634.20 ",No,M,Gurabo,MBA,15.00
+" $50,299.30 ",No,M,Barceloneta,MBA,18.00
+" $54,682.10 ",No,M,Caguas,Bachelor,17.00
+" $44,411.80 ",Yes,M,San Juan,Bachelor,14.00
+" $53,427.00 ",No,F,Fajardo,Bachelor,9.00
+" $52,183.90 ",No,F,Huamacao,Bachelor,21.00
+" $55,744.00 ",Yes,M,Bayamon,MBA,11.00
+" $49,675.00 ",No,M,Ponce,MSc,13.00
+" $51,688.40 ",No,F,Bayamon,MBA,12.00
+" $57,737.20 ",No,M,Carolina,Bachelor,10.00
+" $56,446.90 ",Yes,F,Camuy,Bachelor,19.00
+" $50,405.60 ",No,F,Guaynabo,MSc,14.00
+" $48,523.40 ",No,F,Guaynabo,MSc,14.00
+" $56,681.70 ",Yes,M,Guaynabo,MSc,14.00
+" $49,045.40 ",No,F,Caguas,MSc,15.00
+" $56,673.50 ",No,F,Junco,Bachelor,20.00
+" $59,481.20 ",Yes,M,Bayamon,MBA,11.00
+" $56,657.80 ",Yes,M,Canovanas,Bachelor,11.00
+" $47,305.10 ",Yes,M,Arecibo,MSc,14.00
+" $55,860.90 ",Yes,M,Arecibo,MSc,14.00
+" $52,850.50 ",Yes,M,Caguas,MBA,10.00
+" $52,534.80 ",Yes,F,Humacao,MSc,19.00
+" $51,206.70 ",Yes,M,Las Piedras,MBA,14.00
+" $55,772.50 ",Yes,M,Bayamon,MBA,11.00
+" $42,263.30 ",No,M,Juncos,MSc,15.00
+" $51,634.80 ",Yes,M,Gurabo,MSc,15.00
+" $55,119.80 ",Yes,F,Guaynabo,MSc,14.00
+" $49,132.20 ",No,M,Isabela,MSc,8.00
+" $52,726.30 ",Yes,F,Carolina,MSc,10.00
+" $52,277.50 ",No,F,Humacao,Bachelor,14.00
+" $48,052.20 ",No,F,Caguas,MBA,12.00
+" $54,058.60 ",Yes,F,Ponce,MBA,15.00
+" $52,925.20 ",No,F,San Juan,MBA,8.00
+" $51,660.20 ",Yes,F,San Juan,Bachelor,19.00
+" $46,561.30 ",No,M,Gurabo,MBA,20.00
+" $55,899.60 ",Yes,F,Caguas,Bachelor,17.00
+" $59,305.10 ",Yes,F,Ponce,Bachelor,19.00
+" $51,339.40 ",Yes,F,Aibonito,Bachelor,20.00
+" $52,209.30 ",No,M,Ponce,Bachelor,19.00
+" $49,221.10 ",Yes,M,Fajardo,MBA,10.00
+" $56,031.00 ",Yes,F,Carolina,MSc,10.00
+" $48,495.30 ",No,F,Carolina,MSc,10.00
+" $56,930.90 ",Yes,M,San Juan,Bachelor,14.00
+" $57,060.40 ",Yes,M,Gurabo,MBA,16.00
+" $50,578.50 ",No,M,Rio Grande,Bachelor,9.00
+" $49,581.30 ",No,F,Gurabo,MBA,18.00
+" $52,351.00 ",Yes,M,Fajardo,Bachelor,9.00
+" $51,051.60 ",Yes,F,Salinas,MBA,12.00
+" $49,420.20 ",No,F,Caguas,Bachelor,17.00
+" $53,585.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $52,781.20 ",Yes,M,Gurabo,Bachelor,16.00
+" $48,716.20 ",Yes,M,Arecibo,MSc,14.00
+" $43,289.60 ",No,F,Loiza,Bachelor,11.00
+" $61,017.50 ",Yes,F,Arecibo,MSc,16.00
+" $49,052.40 ",No,F,San Juan,Bachelor,19.00
+" $52,293.50 ",No,M,Arecibo,MSc,14.00
+" $55,339.40 ",Yes,F,Salinas,MBA,12.00
+" $49,369.70 ",Yes,F,Caguas,MSc,15.00
+" $52,231.40 ",Yes,M,Humacao,MSc,19.00
+" $47,767.40 ",Yes,F,Guaynabo,MSc,14.00
+" $55,917.00 ",Yes,M,Caguas,MBA,10.00
+" $50,164.20 ",No,F,Humacao,MSc,19.00
+" $47,616.20 ",No,M,Coamo,Bachelor,9.00
+" $52,422.90 ",No,M,Ponce,MBA,15.00
+" $50,684.20 ",No,F,Guaynabo,MBA,12.00
+" $46,830.90 ",No,F,Aguadilla,Bachelor,19.00
+" $46,089.70 ",Yes,M,Ponce,MBA,12.00
+" $58,429.10 ",Yes,F,Ponce,MBA,18.00
+" $48,794.80 ",Yes,M,Carolina,MBA,14.00
+" $50,931.40 ",Yes,M,Arecibo,MSc,21.00
+" $59,053.60 ",Yes,M,Gurabo,Bachelor,15.00
+" $55,083.70 ",Yes,M,Las Piedras,MBA,10.00
+" $55,496.40 ",Yes,F,Gurabo,Bachelor,15.00
+" $46,779.60 ",Yes,F,Arecibo,MSc,21.00
+" $49,472.20 ",No,M,Carolina,MSc,10.00
+" $50,081.70 ",No,F,Junco,Bachelor,20.00
+" $56,035.80 ",Yes,F,Las Piedras,MSc,15.00
+" $49,710.30 ",No,M,Arecibo,MSc,14.00
+" $55,461.40 ",No,M,Arecibo,MSc,17.00
+" $55,526.00 ",Yes,F,Hatillo,MBA,20.00
+" $48,954.90 ",No,M,San Lorenzo,Bachelor,16.00
+" $50,795.50 ",No,F,Caguas,MSc,15.00
+" $53,451.80 ",Yes,M,Barceloneta,MBA,18.00
+" $54,463.70 ",No,M,Barceloneta,MBA,18.00
+" $59,562.50 ",No,M,Cayey,MSc,18.00
+" $53,782.60 ",No,M,Gurabo,Bachelor,16.00
+" $53,343.00 ",Yes,F,Guaynabo,MBA,14.00
+" $56,525.00 ",No,M,Carolina,MBA,10.00
+" $44,260.80 ",No,M,Gurabo,MBA,18.00
+" $56,293.50 ",No,M,Bayamon,MBA,11.00
+" $55,362.20 ",Yes,F,Ponce,MBA,15.00
+" $53,230.00 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $48,636.30 ",Yes,F,Ponce,MBA,15.00
+" $45,098.00 ",No,M,Gurabo,MBA,20.00
+" $49,766.20 ",Yes,M,Humacao,MSc,19.00
+" $48,979.50 ",No,M,Barceloneta,MSc,18.00
+" $52,235.10 ",Yes,M,Gurabo,MSc,15.00
+" $51,955.30 ",Yes,M,Gurabo,Bachelor,15.00
+" $55,337.60 ",No,F,Isabela,Bachelor,18.00
+" $43,078.00 ",Yes,F,Ponce,Bachelor,19.00
+" $52,323.20 ",Yes,M,Las Piedras,MSc,10.00
+" $47,616.70 ",No,M,Cidra,MSc,18.00
+" $53,635.30 ",Yes,F,Cidra,Bachelor,10.00
+" $58,246.10 ",Yes,F,Rio Grande,Bachelor,9.00
+" $50,641.10 ",No,M,Juncos,MSc,15.00
+" $62,281.10 ",Yes,M,Bayamon,MBA,11.00
+" $50,966.20 ",No,F,Las Piedras,MBA,14.00
+" $51,855.80 ",Yes,M,Isabela,MBA,8.00
+" $50,823.00 ",Yes,M,San Juan,MBA,15.00
+" $49,516.50 ",Yes,M,Arecibo,MSc,17.00
+" $52,755.80 ",Yes,F,Ponce,MBA,18.00
+" $48,229.40 ",No,M,Gurabo,MBA,16.00
+" $52,975.10 ",Yes,M,Salinas,MBA,12.00
+" $55,179.30 ",Yes,M,Juncos,MBA,12.00
+" $53,649.90 ",Yes,F,Ponce,MBA,15.00
+" $58,371.50 ",No,F,Fajardo,Bachelor,9.00
+" $53,014.90 ",No,F,San Juan,Bachelor,21.00
+" $48,757.10 ",Yes,F,Isabela,Bachelor,8.00
+" $48,775.10 ",No,M,Carolina,Bachelor,10.00
+" $48,680.80 ",No,F,Guaynabo,Bachelor,13.00
+" $51,409.70 ",No,F,Ponce,Bachelor,15.00
+" $47,254.80 ",Yes,F,Bayamon,MBA,10.00
+" $51,290.60 ",Yes,F,Las Piedras,MSc,10.00
+" $49,519.40 ",Yes,M,Guaynabo,MBA,12.00
+" $49,590.60 ",No,M,Gurabo,MBA,16.00
+" $50,574.70 ",Yes,F,Hatillo,Bachelor,8.00
+" $54,455.80 ",Yes,M,Gurabo,MBA,16.00
+" $54,407.50 ",Yes,M,Gurabo,MSc,15.00
+" $50,878.30 ",Yes,M,Toa Alta,Bachelor,17.00
+" $58,253.70 ",Yes,M,Arecibo,MSc,14.00
+" $47,915.50 ",Yes,F,Caguas,MBA,8.00
+" $52,768.00 ",Yes,M,Carolina,Bachelor,10.00
+" $46,943.30 ",Yes,M,Arecibo,MBA,10.00
+" $55,254.50 ",Yes,M,Canovanas,Bachelor,11.00
+" $48,574.90 ",No,F,Fajardo,Bachelor,9.00
+" $46,634.10 ",No,M,Bayamon,MBA,12.00
+" $54,500.60 ",Yes,M,Gurabo,MSc,15.00
+" $46,825.50 ",Yes,M,Toa Alta,Bachelor,17.00
+" $56,609.20 ",Yes,M,Arecibo,MSc,14.00
+" $51,652.30 ",Yes,F,Guaynabo,MSc,14.00
+" $44,255.30 ",No,M,San Juan,MBA,14.00
+" $51,772.30 ",No,M,Arecibo,MSc,14.00
+" $46,846.20 ",No,F,Ponce,MSc,13.00
+" $53,848.80 ",No,F,Las Piedras,MBA,15.00
+" $52,152.60 ",Yes,M,Carolina,MSc,14.00
+" $51,653.20 ",No,M,Bayamon,Bachelor,12.00
+" $58,514.50 ",Yes,M,Barceloneta,MBA,18.00
+" $52,122.90 ",Yes,F,Ponce,Bachelor,13.00
+" $51,835.30 ",No,M,Arecibo,MSc,14.00
+" $57,136.00 ",Yes,F,San Juan,MBA,8.00
+" $52,952.50 ",No,F,Gurabo,MSc,15.00
+" $51,835.90 ",Yes,F,San Juan,Bachelor,14.00
+" $57,018.70 ",Yes,M,Las Piedras,MBA,10.00
+" $58,040.20 ",Yes,F,Bayamon,MSc,12.00
+" $49,147.20 ",No,F,Junco,Bachelor,20.00
+" $45,361.30 ",Yes,F,San Juan,Bachelor,19.00
+" $57,309.10 ",No,M,San Juan,Bachelor,14.00
+" $56,661.50 ",Yes,M,Ponce,MSc,18.00
+" $54,451.20 ",Yes,M,Carolina,Bachelor,18.00
+" $50,245.10 ",No,M,Arecibo,MSc,14.00
+" $47,295.80 ",Yes,M,Caguas,Bachelor,15.00
+" $50,000.10 ",Yes,F,Ponce,Bachelor,15.00
+" $52,475.50 ",Yes,F,Gurabo,MBA,18.00
+" $57,610.80 ",Yes,M,Guayama,MBA,20.00
+" $52,034.90 ",Yes,M,Cayey,MBA,12.00
+" $52,546.60 ",No,F,Gurabo,MBA,12.00
+" $45,536.20 ",No,M,Juncos,MSc,15.00
+" $56,053.20 ",Yes,M,Gurabo,MBA,18.00
+" $49,508.10 ",No,F,Aguadilla,Bachelor,19.00
+" $54,580.00 ",Yes,M,Carolina,MSc,10.00
+" $50,973.70 ",No,M,Bayamon,MBA,11.00
+" $50,877.60 ",No,F,Las Piedras,MSc,14.00
+" $55,858.60 ",Yes,M,Carolina,MSc,14.00
+" $52,461.90 ",Yes,M,Utuado,MBA,10.00
+" $46,752.90 ",Yes,M,Carolina,MSc,10.00
+" $45,356.80 ",No,F,Isabela,MBA,12.00
+" $50,642.10 ",Yes,F,Canovanas,Bachelor,17.00
+" $49,792.00 ",No,M,Gurabo,MSc,15.00
+" $48,376.70 ",Yes,M,Guayama,MBA,20.00
+" $58,409.40 ",Yes,F,Gurabo,MBA,18.00
+" $53,623.80 ",Yes,M,San Juan,MSc,14.00
+" $47,762.30 ",Yes,M,Gurabo,MBA,16.00
+" $53,069.30 ",Yes,M,Guayama,MBA,20.00
+" $50,143.20 ",No,M,Bayamon,MBA,11.00
+" $51,451.30 ",No,M,Comerio,Bachelor,16.00
+" $49,950.70 ",Yes,M,Carolina,MBA,10.00
+" $51,501.70 ",Yes,M,Carolina,Bachelor,18.00
+" $40,993.10 ",Yes,F,Juncos,MSc,15.00
+" $50,889.00 ",No,M,Guayama,MBA,20.00
+" $58,765.10 ",Yes,F,Hatillo,Bachelor,19.00
+" $48,663.60 ",No,F,Ponce,Bachelor,19.00
+" $50,253.70 ",Yes,F,Bayamon,MBA,12.00
+" $51,441.40 ",Yes,F,San Juan,Bachelor,20.00
+" $51,847.60 ",Yes,M,Isabela,MSc,17.00
+" $53,262.90 ",No,F,Cayey,Bachelor,18.00
+" $52,170.10 ",Yes,M,Gurabo,MBA,18.00
+" $50,979.40 ",No,F,Guaynabo,MSc,14.00
+" $55,046.60 ",No,F,Guaynabo,MBA,14.00
+" $53,664.40 ",Yes,M,Gurabo,MSc,17.00
+" $51,965.40 ",Yes,F,Guaynabo,MBA,14.00
+" $55,461.90 ",No,M,Arecibo,MSc,14.00
+" $50,678.50 ",No,F,Carolina,MSc,10.00
+" $46,858.80 ",No,M,Arecibo,MBA,10.00
+" $59,115.40 ",No,M,Cidra,Bachelor,10.00
+" $54,790.00 ",Yes,F,San Juan,MBA,8.00
+" $58,364.70 ",Yes,F,Guaynabo,MSc,14.00
+" $48,209.10 ",Yes,M,Carolina,Bachelor,10.00
+" $55,688.10 ",Yes,M,Guaynabo,MBA,16.00
+" $49,676.40 ",Yes,F,Las Piedras,MSc,10.00
+" $52,051.10 ",Yes,F,Isabela,MSc,8.00
+" $50,031.70 ",No,M,Carolina,MSc,15.00
+" $54,091.10 ",No,M,Gurabo,MBA,16.00
+" $53,740.40 ",Yes,M,Gurabo,Bachelor,16.00
+" $52,475.50 ",Yes,F,Barceloneta,MBA,12.00
+" $48,246.80 ",No,M,Isabela,Bachelor,18.00
+" $53,460.80 ",Yes,F,Guaynabo,MSc,14.00
+" $54,405.30 ",Yes,M,San Juan,Bachelor,14.00
+" $48,463.50 ",Yes,M,Toa Alta,Bachelor,17.00
+" $46,951.10 ",No,M,Carolina,Bachelor,10.00
+" $47,356.50 ",Yes,M,Ponce,MSc,13.00
+" $52,247.40 ",No,M,Fajardo,Bachelor,9.00
+" $57,187.40 ",No,M,Isabela,MSc,8.00
+" $53,673.90 ",Yes,M,Ponce,MBA,8.00
+" $48,607.20 ",No,M,Humacao,MSc,19.00
+" $50,671.50 ",Yes,F,Bayamon,MSc,12.00
+" $55,636.70 ",No,M,Gurabo,Bachelor,16.00
+" $48,607.60 ",Yes,F,Ponce,MBA,15.00
+" $50,622.20 ",No,F,Arecibo,MSc,16.00
+" $51,218.80 ",No,M,Barceloneta,Bachelor,18.00
+" $48,150.10 ",Yes,M,Gurabo,MSc,17.00
+" $44,480.30 ",Yes,M,Gurabo,MSc,15.00
+" $51,055.00 ",No,F,Guaynabo,MBA,14.00
+" $52,725.40 ",Yes,F,Isabela,MBA,12.00
+" $50,265.60 ",Yes,M,Humacao,MSc,19.00
+" $50,395.10 ",Yes,F,Toa Alta,Bachelor,17.00
+" $51,260.30 ",No,M,Gurabo,MBA,20.00
+" $53,283.70 ",Yes,F,Carolina,MSc,14.00
+" $52,854.90 ",No,M,Aibonito,Bachelor,20.00
+" $57,223.90 ",Yes,F,Humacao,MBA,14.00
+" $53,128.80 ",Yes,F,Guaynabo,MBA,14.00
+" $54,488.00 ",Yes,F,Las Piedras,MSc,15.00
+" $54,034.00 ",Yes,F,Hatillo,MBA,20.00
+" $54,472.80 ",Yes,F,Juncos,MSc,8.00
+" $51,633.90 ",Yes,F,Arecibo,MSc,16.00
+" $45,187.80 ",Yes,F,Caguas,MBA,12.00
+" $55,530.20 ",No,M,Ponce,MSc,18.00
+" $57,082.50 ",Yes,F,Loiza,Bachelor,11.00
+" $53,990.80 ",Yes,M,Carolina,MBA,10.00
+" $54,332.50 ",No,F,Bayamon,MBA,12.00
+" $56,110.80 ",No,F,Guaynabo,MSc,14.00
+" $57,035.60 ",No,F,Bayamon,MSc,12.00
+" $54,727.80 ",No,M,Aguadilla,Bachelor,19.00
+" $57,179.20 ",Yes,M,San Juan,MBA,14.00
+" $56,188.20 ",No,F,Las Piedras,MSc,11.00
+" $56,918.00 ",Yes,M,Cayey,MBA,12.00
+" $45,561.20 ",Yes,F,Caguas,Bachelor,17.00
+" $58,347.70 ",No,M,Arecibo,MSc,21.00
+" $48,683.70 ",No,F,Toa Baja,Bachelor,17.00
+" $50,792.00 ",No,M,Isabela,MBA,12.00
+" $47,187.50 ",Yes,F,Guaynabo,MSc,14.00
+" $50,807.50 ",No,M,San Juan,Bachelor,14.00
+" $45,255.60 ",No,M,Cidra,MSc,18.00
+" $52,120.10 ",Yes,M,Loiza,Bachelor,11.00
+" $59,522.50 ",No,F,Ponce,Bachelor,19.00
+" $45,468.10 ",Yes,M,Ponce,MBA,15.00
+" $51,108.00 ",Yes,M,Guayama,MBA,20.00
+" $45,136.50 ",No,M,Gurabo,MSc,17.00
+" $45,922.60 ",Yes,M,Gurabo,MBA,16.00
+" $46,653.30 ",No,M,Arecibo,MSc,14.00
+" $47,596.90 ",No,F,Caguas,Bachelor,17.00
+" $41,978.20 ",Yes,M,Arecibo,MSc,14.00
+" $54,384.30 ",Yes,F,Guaynabo,MSc,14.00
+" $57,037.70 ",Yes,M,Gurabo,MSc,18.00
+" $52,552.80 ",Yes,M,Gurabo,Bachelor,15.00
+" $48,302.30 ",No,M,Gurabo,MBA,18.00
+" $57,575.90 ",Yes,M,Bayamon,MBA,11.00
+" $47,736.50 ",Yes,F,Junco,Bachelor,20.00
+" $51,221.60 ",Yes,F,Las Piedras,MBA,15.00
+" $49,395.20 ",Yes,M,Juncos,MSc,15.00
+" $51,556.60 ",Yes,F,Las Piedras,MSc,15.00
+" $54,285.60 ",Yes,M,Rio Grande,Bachelor,16.00
+" $55,738.10 ",Yes,M,Salinas,MBA,12.00
+" $56,270.50 ",Yes,F,Ponce,MBA,8.00
+" $54,174.20 ",Yes,F,Loiza,Bachelor,11.00
+" $46,851.50 ",No,F,Ponce,Bachelor,19.00
+" $53,771.60 ",Yes,M,Guaynabo,MBA,12.00
+" $58,819.40 ",No,F,Gurabo,MBA,18.00
+" $49,724.10 ",Yes,F,Camuy,Bachelor,19.00
+" $48,772.70 ",No,F,Las Piedras,MSc,10.00
+" $50,636.00 ",Yes,M,Carolina,Bachelor,10.00
+" $58,051.20 ",No,F,San Juan,Bachelor,19.00
+" $47,845.70 ",Yes,F,Guaynabo,Bachelor,13.00
+" $56,565.60 ",Yes,F,Cidra,Bachelor,10.00
+" $49,968.50 ",No,M,San Juan,MBA,14.00
+" $52,703.80 ",No,M,Hatillo,Bachelor,18.00
+" $53,933.10 ",No,F,San Juan,Bachelor,20.00
+" $50,887.10 ",No,F,Carolina,MSc,10.00
+" $52,306.30 ",Yes,F,Arecibo,MSc,16.00
+" $48,916.70 ",No,M,Humacao,MSc,19.00
+" $50,574.70 ",No,M,San Lorenzo,Bachelor,16.00
+" $53,406.80 ",No,M,Gurabo,MSc,15.00
+" $49,044.20 ",No,M,Arecibo,MSc,14.00
+" $47,420.60 ",No,F,Guaynabo,MSc,14.00
+" $52,687.80 ",Yes,M,Ponce,MSc,13.00
+" $50,099.60 ",No,M,Arecibo,MSc,14.00
+" $52,263.70 ",Yes,F,Carolina,MSc,10.00
+" $51,521.60 ",Yes,M,Guaynabo,MSc,14.00
+" $50,120.80 ",Yes,F,Toa Alta,Bachelor,17.00
+" $47,929.80 ",No,M,Gurabo,MSc,17.00
+" $45,226.10 ",Yes,F,Hatillo,Bachelor,19.00
+" $54,669.50 ",Yes,M,Barceloneta,MBA,20.00
+" $57,486.70 ",Yes,M,Cidra,MSc,18.00
+" $60,795.30 ",Yes,F,Junco,Bachelor,20.00
+" $48,696.20 ",No,M,San Juan,MBA,8.00
+" $47,524.90 ",Yes,M,Carolina,MSc,15.00
+" $53,105.90 ",Yes,M,Arecibo,MSc,14.00
+" $50,462.90 ",No,M,Isabela,MBA,8.00
+" $49,269.80 ",Yes,F,Ponce,Bachelor,15.00
+" $50,534.40 ",Yes,M,Carolina,MBA,14.00
+" $52,397.30 ",Yes,M,Gurabo,Bachelor,16.00
+" $54,495.20 ",Yes,M,Comerio,Bachelor,16.00
+" $50,435.90 ",Yes,F,Guaynabo,MSc,14.00
+" $50,531.20 ",Yes,M,Gurabo,MBA,18.00
+" $57,551.40 ",Yes,F,Guaynabo,MSc,14.00
+" $54,594.70 ",No,F,Las Piedras,MBA,12.00
+" $47,166.40 ",Yes,M,Gurabo,Bachelor,15.00
+" $51,741.40 ",Yes,F,Isabela,MSc,17.00
+" $53,435.30 ",No,M,Humacao,MBA,18.00
+" $52,679.30 ",Yes,M,Gurabo,MBA,15.00
+" $46,601.90 ",Yes,F,Bayamon,MSc,12.00
+" $54,307.70 ",Yes,M,Carolina,MSc,10.00
+" $56,731.30 ",Yes,M,Caguas,Bachelor,16.00
+" $50,638.50 ",No,F,Hatillo,Bachelor,8.00
+" $54,696.20 ",Yes,F,Isabela,Bachelor,18.00
+" $53,293.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $48,092.70 ",Yes,F,Comerio,Bachelor,16.00
+" $46,818.10 ",Yes,F,Isabela,MSc,17.00
+" $63,174.40 ",Yes,M,Camuy,Bachelor,16.00
+" $55,925.70 ",Yes,M,Humacao,MSc,19.00
+" $52,614.70 ",Yes,M,Juncos,MSc,15.00
+" $47,704.30 ",No,M,Gurabo,MBA,16.00
+" $53,702.20 ",Yes,M,Ponce,MSc,13.00
+" $55,390.50 ",Yes,F,Arecibo,MSc,16.00
+" $47,527.10 ",Yes,F,Isabela,Bachelor,18.00
+" $55,157.80 ",Yes,F,Guaynabo,MSc,14.00
+" $51,015.70 ",No,M,Ponce,Bachelor,19.00
+" $50,293.10 ",No,M,Bayamon,MBA,12.00
+" $53,503.40 ",No,M,Carolina,Bachelor,11.00
+" $55,497.80 ",Yes,M,Arecibo,MSc,14.00
+" $50,811.70 ",Yes,M,Gurabo,Bachelor,15.00
+" $53,547.10 ",No,F,Caguas,MBA,12.00
+" $51,882.10 ",Yes,M,Gurabo,MSc,15.00
+" $51,922.80 ",No,F,Ponce,MBA,15.00
+" $50,394.50 ",Yes,F,Isabela,MSc,8.00
+" $54,219.30 ",Yes,M,Carolina,Bachelor,11.00
+" $49,325.20 ",Yes,F,Ponce,MBA,15.00
+" $59,580.00 ",Yes,F,Juncos,MSc,8.00
+" $61,116.80 ",Yes,F,Caguas,MBA,8.00
+" $59,078.10 ",Yes,M,Bayamon,Bachelor,11.00
+" $53,976.70 ",Yes,M,Las Piedras,Bachelor,10.00
+" $47,455.90 ",No,M,Camuy,Bachelor,16.00
+" $60,610.60 ",No,M,Isabela,MBA,8.00
+" $48,336.10 ",Yes,F,Camuy,Bachelor,19.00
+" $48,079.90 ",No,M,Isabela,MSc,8.00
+" $48,650.60 ",Yes,M,Las Piedras,Bachelor,10.00
+" $60,785.10 ",Yes,M,Humacao,Bachelor,16.00
+" $50,602.00 ",No,M,Gurabo,MBA,20.00
+" $47,741.10 ",No,M,Guaynabo,MBA,12.00
+" $52,172.90 ",Yes,M,Gurabo,MSc,18.00
+" $54,551.50 ",Yes,F,Juncos,MSc,15.00
+" $56,410.60 ",Yes,F,Guaynabo,MSc,14.00
+" $54,053.20 ",Yes,M,Gurabo,MSc,15.00
+" $47,368.50 ",Yes,F,Bayamon,MBA,12.00
+" $51,361.00 ",Yes,F,Juncos,MSc,8.00
+" $55,035.70 ",Yes,M,Gurabo,MBA,16.00
+" $50,603.90 ",No,M,Carolina,MSc,10.00
+" $46,945.90 ",No,M,Carolina,MSc,10.00
+" $49,167.80 ",Yes,M,Humacao,MSc,19.00
+" $47,228.20 ",No,M,Bayamon,MSc,12.00
+" $42,003.00 ",No,M,Arecibo,MSc,14.00
+" $47,891.70 ",Yes,F,Las Piedras,MSc,11.00
+" $42,905.30 ",No,M,Rio Grande,Bachelor,9.00
+" $48,673.70 ",No,M,Arecibo,MSc,14.00
+" $54,401.90 ",No,F,Guaynabo,MBA,14.00
+" $53,665.50 ",No,M,Isabela,MBA,12.00
+" $61,884.20 ",Yes,M,Gurabo,MSc,15.00
+" $49,518.30 ",Yes,M,Carolina,MBA,10.00
+" $43,754.70 ",Yes,F,Carolina,MBA,12.00
+" $46,611.90 ",No,F,Yabucoa,Bachelor,16.00
+" $54,683.20 ",No,M,Isabela,Bachelor,18.00
+" $56,281.10 ",Yes,F,Bayamon,MBA,12.00
+" $51,205.50 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $45,424.60 ",No,F,Caguas,MBA,8.00
+" $54,859.20 ",Yes,F,Arecibo,MSc,21.00
+" $48,535.90 ",Yes,M,San Juan,Bachelor,14.00
+" $51,969.10 ",Yes,M,Comerio,Bachelor,16.00
+" $58,393.20 ",No,M,Isabela,MSc,17.00
+" $51,404.40 ",Yes,M,Humacao,MSc,19.00
+" $51,564.60 ",No,M,San Juan,MBA,14.00
+" $57,811.00 ",Yes,M,Hatillo,Bachelor,19.00
+" $51,809.30 ",No,F,Caguas,Bachelor,17.00
+" $59,355.20 ",Yes,M,Carolina,Bachelor,21.00
+" $49,645.60 ",No,M,Gurabo,MSc,15.00
+" $53,482.70 ",Yes,F,Hatillo,Bachelor,8.00
+" $46,733.70 ",No,M,Las Piedras,MBA,10.00
+" $47,217.50 ",No,M,Bayamon,MSc,12.00
+" $50,670.20 ",No,F,Hatillo,Bachelor,19.00
+" $53,188.20 ",Yes,M,Barceloneta,MBA,20.00
+" $57,365.30 ",Yes,M,Carolina,Bachelor,17.00
+" $50,694.40 ",No,F,Bayamon,MBA,12.00
+" $55,803.20 ",Yes,M,Arecibo,MSc,21.00
+" $41,283.40 ",No,M,Camuy,Bachelor,16.00
+" $44,119.60 ",Yes,M,Juncos,MBA,12.00
+" $53,140.70 ",Yes,M,Las Piedras,MSc,15.00
+" $54,955.20 ",Yes,M,Carolina,MSc,14.00
+" $48,410.40 ",No,M,Barceloneta,MBA,20.00
+" $46,428.50 ",No,F,Isabela,MSc,8.00
+" $55,470.10 ",Yes,F,Hatillo,Bachelor,8.00
+" $54,641.70 ",Yes,F,Carolina,Bachelor,18.00
+" $55,777.90 ",No,M,Ponce,MSc,13.00
+" $46,437.60 ",No,F,San Juan,Bachelor,20.00
+" $51,960.80 ",Yes,F,Las Piedras,MBA,15.00
+" $48,032.10 ",No,M,Las Piedras,MSc,15.00
+" $53,544.10 ",No,F,Comerio,Bachelor,16.00
+" $50,513.40 ",No,F,Ponce,Bachelor,15.00
+" $57,857.00 ",Yes,M,Gurabo,MBA,16.00
+" $53,779.20 ",Yes,M,Arecibo,MSc,21.00
+" $58,384.10 ",Yes,M,Cidra,MSc,18.00
+" $58,926.30 ",Yes,F,Arecibo,MSc,21.00
+" $50,978.10 ",No,M,Toa Alta,Bachelor,17.00
+" $56,833.50 ",Yes,F,Canovanas,Bachelor,11.00
+" $59,511.10 ",Yes,M,Guaynabo,MBA,12.00
+" $53,440.20 ",Yes,F,Ponce,MBA,15.00
+" $52,557.20 ",Yes,M,Juncos,MSc,15.00
+" $52,777.50 ",No,F,Carolina,MSc,10.00
+" $44,072.30 ",Yes,M,Las Piedras,MBA,10.00
+" $52,214.20 ",Yes,M,Humacao,MSc,19.00
+" $51,455.00 ",Yes,F,Guaynabo,MSc,14.00
+" $49,747.60 ",No,M,Las Piedras,MBA,10.00
+" $47,047.00 ",Yes,M,Comerio,Bachelor,16.00
+" $45,881.10 ",Yes,M,Gurabo,MSc,15.00
+" $51,713.50 ",Yes,M,San Juan,MBA,14.00
+" $52,800.60 ",No,F,Humacao,MSc,19.00
+" $49,963.00 ",No,F,San Juan,Bachelor,19.00
+" $53,668.20 ",Yes,M,Carolina,MBA,14.00
+" $52,510.00 ",Yes,F,Camuy,Bachelor,19.00
+" $45,380.40 ",No,M,Humacao,Bachelor,16.00
+" $55,974.60 ",Yes,M,Isabela,MSc,8.00
+" $54,879.90 ",Yes,M,San Juan,Bachelor,14.00
+" $47,716.80 ",Yes,F,Ponce,Bachelor,15.00
+" $53,619.80 ",Yes,F,Humacao,MBA,19.00
+" $58,766.40 ",Yes,M,Gurabo,MSc,15.00
+" $50,913.20 ",No,M,Isabela,Bachelor,18.00
+" $50,163.90 ",Yes,M,Isabela,MSc,17.00
+" $42,104.00 ",No,M,Juncos,MBA,12.00
+" $54,300.40 ",No,F,Guaynabo,MSc,14.00
+" $56,805.90 ",Yes,M,Carolina,MBA,10.00
+" $46,898.40 ",Yes,M,Guaynabo,MSc,14.00
+" $57,526.30 ",Yes,M,Isabela,MSc,8.00
+" $45,656.10 ",Yes,M,Carolina,Bachelor,20.00
+" $47,605.50 ",Yes,M,Caguas,Bachelor,19.00
+" $51,357.60 ",Yes,F,Ponce,MBA,12.00
+" $48,555.60 ",No,F,Bayamon,MBA,12.00
+" $48,001.20 ",No,M,Barceloneta,MBA,20.00
+" $54,312.50 ",No,M,Humacao,MBA,18.00
+" $54,363.80 ",Yes,M,San Juan,Bachelor,14.00
+" $49,881.60 ",No,F,Guaynabo,MBA,12.00
+" $60,859.10 ",Yes,M,Arecibo,MBA,10.00
+" $49,656.90 ",No,F,Cayey,MSc,18.00
+" $49,588.50 ",No,F,Ponce,Bachelor,18.00
+" $51,560.00 ",No,F,Guaynabo,MSc,14.00
+" $53,946.40 ",Yes,M,Las Piedras,MBA,10.00
+" $51,618.50 ",Yes,F,Arecibo,MBA,10.00
+" $49,001.90 ",Yes,M,Guaynabo,MBA,12.00
+" $49,260.40 ",No,F,Carolina,MSc,10.00
+" $48,691.20 ",No,F,Guaynabo,MBA,14.00
+" $55,443.10 ",No,M,Arecibo,MSc,14.00
+" $58,171.40 ",No,M,Arecibo,MSc,14.00
+" $51,968.10 ",Yes,M,Guaynabo,MBA,12.00
+" $53,332.80 ",No,M,Humacao,MSc,19.00
+" $52,604.50 ",Yes,F,Toa Baja,Bachelor,17.00
+" $57,409.70 ",No,M,Canovanas,Bachelor,11.00
+" $46,418.50 ",No,F,Las Piedras,MBA,20.00
+" $47,393.50 ",No,M,Carolina,MSc,14.00
+" $49,634.90 ",Yes,F,San Juan,Bachelor,19.00
+" $53,162.00 ",No,M,Carolina,Bachelor,10.00
+" $54,195.60 ",Yes,M,Gurabo,Bachelor,15.00
+" $53,704.20 ",No,F,Bayamon,MSc,12.00
+" $52,411.80 ",No,M,Guaynabo,MBA,16.00
+" $50,006.30 ",No,F,Cayey,Bachelor,18.00
+" $56,617.90 ",No,M,Carolina,MSc,8.00
+" $56,047.40 ",Yes,F,Bayamon,MSc,12.00
+" $59,752.30 ",Yes,M,Guayama,MBA,20.00
+" $60,893.10 ",Yes,M,Barceloneta,MBA,18.00
+" $51,532.70 ",No,F,Caguas,MBA,8.00
+" $58,316.30 ",Yes,M,Caguas,Bachelor,16.00
+" $46,764.60 ",Yes,M,Arecibo,MSc,14.00
+" $54,206.90 ",No,M,Gurabo,Bachelor,16.00
+" $51,759.10 ",No,F,Bayamon,MBA,10.00
+" $59,159.70 ",No,F,Canovanas,Bachelor,11.00
+" $50,081.70 ",Yes,M,Carolina,MBA,8.00
+" $43,757.00 ",Yes,M,Hatillo,Bachelor,19.00
+" $47,315.60 ",No,M,San Juan,MBA,8.00
+" $49,264.90 ",Yes,M,Carolina,MBA,10.00
+" $50,362.70 ",Yes,M,Bayamon,MBA,11.00
+" $43,860.60 ",No,M,San Lorenzo,Bachelor,16.00
+" $54,092.10 ",No,M,Gurabo,MSc,15.00
+" $55,928.70 ",Yes,F,Isabela,MSc,17.00
+" $47,988.50 ",No,M,Fajardo,MBA,10.00
+" $57,995.70 ",Yes,F,Las Piedras,MBA,12.00
+" $53,706.30 ",Yes,M,Caguas,MBA,12.00
+" $46,042.10 ",No,M,Gurabo,Bachelor,16.00
+" $48,142.70 ",Yes,M,Canovanas,Bachelor,11.00
+" $54,258.10 ",Yes,F,Ponce,MSc,13.00
+" $54,136.30 ",No,M,Aibonito,Bachelor,20.00
+" $50,766.90 ",No,M,Las Piedras,MBA,10.00
+" $54,838.60 ",No,F,Huamacao,Bachelor,21.00
+" $45,223.70 ",No,M,Isabela,Bachelor,18.00
+" $55,508.40 ",No,M,Bayamon,MBA,11.00
+" $52,192.50 ",Yes,F,Fajardo,Bachelor,9.00
+" $50,028.70 ",Yes,M,Gurabo,MBA,18.00
+" $56,874.80 ",No,M,Arecibo,MSc,14.00
+" $52,858.70 ",Yes,M,Gurabo,MSc,17.00
+" $54,000.30 ",No,M,Carolina,Bachelor,10.00
+" $54,084.30 ",Yes,F,Caguas,MBA,8.00
+" $53,052.30 ",Yes,M,Gurabo,MBA,15.00
+" $50,077.40 ",Yes,M,Carolina,MSc,14.00
+" $48,103.10 ",Yes,M,Gurabo,MBA,16.00
+" $49,849.80 ",No,M,Gurabo,MSc,17.00
+" $49,589.60 ",Yes,M,Utuado,MBA,10.00
+" $58,035.30 ",Yes,M,Rio Grande,Bachelor,9.00
+" $48,370.90 ",Yes,M,Arecibo,MSc,17.00
+" $48,992.50 ",Yes,M,Bayamon,MBA,11.00
+" $58,628.30 ",Yes,M,Rio Grande,Bachelor,16.00
+" $55,218.70 ",Yes,F,Toa Baja,Bachelor,17.00
+" $50,806.90 ",No,F,Las Piedras,MSc,10.00
+" $47,110.30 ",Yes,F,Guaynabo,MSc,14.00
+" $55,480.30 ",No,M,Camuy,Bachelor,16.00
+" $47,696.50 ",No,M,Gurabo,MBA,16.00
+" $52,891.20 ",No,M,Aguadilla,Bachelor,19.00
+" $55,825.10 ",Yes,M,Barceloneta,Bachelor,18.00
+" $51,293.40 ",No,F,Ponce,MSc,13.00
+" $51,391.50 ",No,F,Bayamon,MSc,12.00
+" $51,091.50 ",Yes,F,Aguadilla,Bachelor,19.00
+" $53,475.40 ",Yes,M,Arecibo,MSc,17.00
+" $50,535.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $50,252.70 ",No,M,Gurabo,Bachelor,16.00
+" $51,987.70 ",Yes,M,Gurabo,MBA,20.00
+" $50,850.20 ",Yes,M,Bayamon,Bachelor,11.00
+" $53,574.30 ",Yes,M,Gurabo,MSc,17.00
+" $54,160.50 ",Yes,M,Ponce,MSc,12.00
+" $50,076.70 ",No,M,Guaynabo,MBA,12.00
+" $49,289.30 ",No,F,Las Piedras,MSc,15.00
+" $57,960.50 ",Yes,F,Arecibo,MSc,21.00
+" $48,696.20 ",No,F,Cayey,MSc,18.00
+" $50,353.20 ",Yes,M,Ponce,Bachelor,19.00
+" $52,746.70 ",No,M,Ponce,MSc,13.00
+" $58,977.30 ",Yes,F,Bayamon,MSc,12.00
+" $55,796.70 ",Yes,M,Fajardo,MBA,10.00
+" $56,156.70 ",Yes,F,Hatillo,Bachelor,19.00
+" $52,303.20 ",Yes,F,Ponce,MSc,8.00
+" $50,498.20 ",No,F,Guayama,MBA,20.00
+" $57,888.80 ",No,M,Humacao,MSc,18.00
+" $55,218.70 ",No,F,Hatillo,MBA,20.00
+" $53,891.50 ",Yes,M,Barceloneta,MBA,18.00
+" $46,572.20 ",No,M,Arecibo,MBA,10.00
+" $55,882.90 ",Yes,M,Gurabo,MSc,17.00
+" $48,119.20 ",Yes,F,Guaynabo,MSc,14.00
+" $56,945.90 ",No,F,Ponce,MSc,13.00
+" $58,692.50 ",No,M,Canovanas,Bachelor,11.00
+" $58,755.70 ",No,F,Humacao,MSc,19.00
+" $49,909.90 ",No,M,Las Piedras,MBA,10.00
+" $49,259.60 ",No,M,Gurabo,MSc,15.00
+" $41,354.80 ",Yes,M,Caguas,MBA,8.00
+" $54,531.10 ",Yes,F,Bayamon,MSc,11.00
+" $56,120.40 ",No,F,Las Piedras,MBA,20.00
+" $47,154.90 ",No,F,Guayama,MBA,20.00
+" $54,106.50 ",Yes,M,Gurabo,MBA,16.00
+" $52,803.80 ",Yes,M,Ponce,MSc,13.00
+" $55,003.20 ",No,F,Cayey,Bachelor,18.00
+" $50,982.80 ",No,F,Caguas,Bachelor,17.00
+" $55,169.40 ",No,M,Gurabo,MBA,15.00
+" $57,771.60 ",No,M,Carolina,Bachelor,11.00
+" $47,047.00 ",Yes,F,San Juan,Bachelor,21.00
+" $51,042.20 ",No,M,Comerio,Bachelor,16.00
+" $50,593.00 ",No,F,Yabucoa,Bachelor,16.00
+" $53,406.50 ",Yes,M,Barceloneta,MBA,20.00
+" $56,278.30 ",Yes,F,Humacao,MBA,19.00
+" $51,469.10 ",Yes,F,Guaynabo,MBA,16.00
+" $55,186.30 ",Yes,M,Cidra,Bachelor,10.00
+" $45,342.10 ",No,M,Bayamon,MBA,12.00
+" $47,972.50 ",No,M,Juncos,MSc,15.00
+" $55,965.80 ",Yes,M,Gurabo,MSc,15.00
+" $54,496.40 ",Yes,M,Gurabo,Bachelor,16.00
+" $45,729.10 ",No,M,Las Piedras,Bachelor,20.00
+" $55,385.50 ",Yes,M,Juncos,MSc,15.00
+" $50,911.60 ",No,M,Las Piedras,MBA,12.00
+" $50,925.70 ",Yes,M,Gurabo,MSc,15.00
+" $50,792.00 ",No,F,Caguas,Bachelor,17.00
+" $48,931.50 ",No,F,Gurabo,Bachelor,15.00
+" $44,579.90 ",Yes,F,Guaynabo,MSc,14.00
+" $49,189.60 ",Yes,M,Gurabo,MBA,16.00
+" $53,169.40 ",Yes,M,Caguas,Bachelor,16.00
+" $52,389.60 ",No,M,Guaynabo,MBA,12.00
+" $53,955.90 ",No,M,Camuy,Bachelor,16.00
+" $47,873.30 ",Yes,M,Ponce,MSc,12.00
+" $46,055.20 ",No,F,Hatillo,Bachelor,8.00
+" $55,314.90 ",Yes,M,Gurabo,MSc,15.00
+" $49,156.00 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $49,365.30 ",No,M,Carolina,MBA,8.00
+" $48,712.00 ",Yes,F,Ponce,MBA,12.00
+" $46,058.70 ",No,F,San Juan,Bachelor,19.00
+" $44,606.40 ",No,M,Cidra,Bachelor,10.00
+" $50,623.20 ",No,F,Bayamon,MSc,12.00
+" $54,623.40 ",Yes,M,Arecibo,MSc,14.00
+" $47,846.70 ",No,M,Humacao,Bachelor,16.00
+" $52,928.60 ",Yes,M,Caguas,Bachelor,19.00
+" $52,543.20 ",No,M,Guaynabo,MBA,12.00
+" $50,962.80 ",No,M,San Juan,Bachelor,14.00
+" $55,001.20 ",Yes,F,Humacao,MSc,19.00
+" $55,392.80 ",Yes,M,Carolina,MBA,12.00
+" $44,481.90 ",Yes,M,Gurabo,Bachelor,16.00
+" $53,549.10 ",Yes,M,Bayamon,MBA,11.00
+" $42,442.20 ",No,M,San Juan,Bachelor,14.00
+" $55,507.50 ",No,M,Juncos,MSc,15.00
+" $52,039.50 ",Yes,M,Caguas,MBA,12.00
+" $54,592.00 ",Yes,M,Salinas,MBA,12.00
+" $50,674.70 ",Yes,M,Humacao,MSc,18.00
+" $52,381.90 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $54,328.10 ",No,F,San Juan,Bachelor,19.00
+" $48,687.90 ",Yes,F,Bayamon,MSc,11.00
+" $45,661.10 ",No,M,Carolina,Bachelor,18.00
+" $52,431.30 ",No,F,Caguas,Bachelor,17.00
+" $57,122.90 ",Yes,M,Barceloneta,MBA,18.00
+" $55,811.10 ",Yes,M,Gurabo,Bachelor,16.00
+" $52,395.10 ",Yes,M,Gurabo,MSc,15.00
+" $45,214.20 ",No,M,Carolina,Bachelor,10.00
+" $53,804.20 ",Yes,F,Gurabo,MBA,18.00
+" $58,829.10 ",Yes,F,Ponce,MBA,12.00
+" $59,256.10 ",Yes,F,Yabucoa,Bachelor,16.00
+" $60,230.60 ",No,M,Las Piedras,MSc,10.00
+" $56,375.20 ",Yes,M,Gurabo,MSc,15.00
+" $52,030.90 ",Yes,M,Cayey,MBA,12.00
+" $55,145.80 ",Yes,F,Juncos,MSc,8.00
+" $57,992.70 ",No,F,Guaynabo,MSc,14.00
+" $49,637.00 ",No,F,Arecibo,MSc,21.00
+" $44,538.60 ",Yes,M,Gurabo,MSc,15.00
+" $59,760.80 ",Yes,M,Gurabo,MBA,16.00
+" $52,388.00 ",Yes,M,San Juan,Bachelor,14.00
+" $50,246.80 ",Yes,F,Gurabo,MBA,12.00
+" $52,300.80 ",Yes,M,Isabela,Bachelor,18.00
+" $44,194.20 ",Yes,M,San Juan,Bachelor,14.00
+" $50,494.00 ",No,M,Carolina,MSc,8.00
+" $51,753.00 ",Yes,F,Caguas,MBA,12.00
+" $55,605.80 ",Yes,M,Guaynabo,MBA,12.00
+" $46,391.60 ",Yes,M,Guaynabo,MBA,12.00
+" $53,614.70 ",Yes,F,Ponce,MBA,15.00
+" $51,326.50 ",No,M,Humacao,MSc,19.00
+" $54,444.40 ",No,F,Junco,Bachelor,20.00
+" $56,170.90 ",No,M,Carolina,MBA,10.00
+" $46,599.00 ",No,M,Carolina,Bachelor,18.00
+" $54,749.30 ",Yes,F,Ponce,MSc,13.00
+" $49,129.50 ",Yes,M,Ponce,MBA,12.00
+" $57,115.60 ",Yes,M,Rio Grande,Bachelor,9.00
+" $52,195.30 ",Yes,M,Ponce,MSc,18.00
+" $52,828.00 ",Yes,M,Gurabo,MSc,15.00
+" $54,275.30 ",Yes,M,Caguas,Bachelor,16.00
+" $53,903.70 ",Yes,M,Ponce,MSc,13.00
+" $51,081.80 ",No,M,Bayamon,MBA,12.00
+" $51,754.50 ",No,M,Juncos,MBA,12.00
+" $46,348.00 ",Yes,F,Bayamon,MSc,11.00
+" $51,566.70 ",No,M,San Lorenzo,Bachelor,16.00
+" $52,194.10 ",Yes,M,Rio Grande,Bachelor,9.00
+" $49,270.20 ",No,F,Loiza,Bachelor,11.00
+" $57,735.40 ",Yes,M,Arecibo,MSc,14.00
+" $54,715.20 ",Yes,M,Gurabo,MSc,17.00
+" $47,727.70 ",No,M,Gurabo,MBA,16.00
+" $53,432.90 ",Yes,F,Ponce,MSc,13.00
+" $54,063.50 ",Yes,F,Junco,Bachelor,20.00
+" $51,546.50 ",Yes,F,Humacao,MSc,19.00
+" $53,352.20 ",Yes,M,Isabela,Bachelor,18.00
+" $47,321.40 ",Yes,M,Gurabo,MBA,16.00
+" $49,067.60 ",No,M,Canovanas,Bachelor,11.00
+" $50,600.40 ",No,M,Gurabo,MBA,15.00
+" $45,545.60 ",Yes,M,Carolina,Bachelor,18.00
+" $53,036.30 ",Yes,F,Fajardo,Bachelor,9.00
+" $47,767.90 ",Yes,M,Juncos,MSc,15.00
+" $49,830.80 ",Yes,M,Gurabo,MBA,18.00
+" $54,652.60 ",Yes,M,Gurabo,MSc,18.00
+" $55,579.40 ",Yes,M,Gurabo,MBA,15.00
+" $48,571.40 ",No,F,Isabela,MSc,8.00
+" $58,532.70 ",Yes,M,Gurabo,MSc,15.00
+" $50,595.60 ",No,M,Humacao,MBA,18.00
+" $56,662.20 ",No,M,Gurabo,MBA,15.00
+" $55,827.10 ",No,F,San Juan,Bachelor,19.00
+" $57,507.20 ",No,F,Fajardo,Bachelor,9.00
+" $47,895.70 ",Yes,M,Isabela,MSc,8.00
+" $49,154.80 ",No,M,Isabela,Bachelor,8.00
+" $52,755.50 ",Yes,F,Las Piedras,MBA,12.00
+" $48,408.20 ",No,M,San Juan,MBA,15.00
+" $55,365.30 ",Yes,M,Carolina,MSc,10.00
+" $48,990.10 ",Yes,F,Aibonito,Bachelor,20.00
+" $49,502.70 ",Yes,M,San Juan,Bachelor,14.00
+" $51,905.10 ",No,F,Ponce,MBA,8.00
+" $54,383.90 ",Yes,F,Guaynabo,MBA,14.00
+" $52,684.40 ",No,M,Carolina,MBA,8.00
+" $52,114.60 ",No,F,Ponce,Bachelor,15.00
+" $49,243.00 ",No,M,Humacao,Bachelor,16.00
+" $52,335.30 ",Yes,F,Guaynabo,MSc,14.00
+" $52,567.70 ",Yes,M,Barceloneta,MSc,18.00
+" $57,173.30 ",No,F,Juncos,MSc,8.00
+" $54,050.00 ",No,M,Carolina,MSc,14.00
+" $50,616.40 ",No,M,Fajardo,Bachelor,16.00
+" $53,899.20 ",Yes,F,Las Piedras,MSc,10.00
+" $44,661.60 ",No,F,Juncos,MSc,15.00
+" $47,959.30 ",Yes,M,Gurabo,Bachelor,15.00
+" $47,472.60 ",No,F,Fajardo,Bachelor,16.00
+" $52,054.80 ",Yes,M,Las Piedras,MBA,10.00
+" $51,642.40 ",No,M,Carolina,MSc,14.00
+" $49,806.40 ",Yes,M,Humacao,MSc,18.00
+" $51,416.20 ",Yes,M,Guayama,MBA,20.00
+" $51,565.50 ",Yes,F,Toa Alta,Bachelor,17.00
+" $52,973.00 ",Yes,M,Guayama,MBA,20.00
+" $57,101.90 ",No,F,Guaynabo,MSc,14.00
+" $52,733.20 ",No,M,Isabela,MSc,8.00
+" $56,082.90 ",Yes,M,Humacao,MSc,19.00
+" $52,304.10 ",Yes,M,Ponce,MBA,12.00
+" $45,483.20 ",Yes,M,Humacao,MSc,19.00
+" $52,403.80 ",Yes,M,Caguas,Bachelor,16.00
+" $51,046.00 ",Yes,F,Guayama,MBA,20.00
+" $51,932.60 ",Yes,F,Camuy,Bachelor,19.00
+" $45,365.80 ",No,F,San Juan,Bachelor,21.00
+" $51,416.50 ",Yes,M,Bayamon,MBA,12.00
+" $55,068.50 ",Yes,F,Canovanas,Bachelor,11.00
+" $50,536.30 ",No,M,San Lorenzo,Bachelor,16.00
+" $56,072.80 ",Yes,F,Guaynabo,Bachelor,13.00
+" $54,322.50 ",No,M,Arecibo,MSc,14.00
+" $52,905.50 ",Yes,M,Gurabo,MBA,15.00
+" $43,034.70 ",No,F,Camuy,Bachelor,19.00
+" $51,235.50 ",Yes,F,Ponce,Bachelor,15.00
+" $54,875.80 ",No,F,Comerio,Bachelor,16.00
+" $56,366.50 ",Yes,F,Bayamon,MBA,12.00
+" $41,984.50 ",No,M,Gurabo,MSc,15.00
+" $47,984.70 ",Yes,M,Rio Grande,Bachelor,9.00
+" $48,955.70 ",Yes,F,Guaynabo,MBA,14.00
+" $55,760.70 ",No,M,Humacao,MSc,19.00
+" $48,188.80 ",Yes,M,Isabela,Bachelor,18.00
+" $46,227.10 ",Yes,F,Humacao,MBA,14.00
+" $49,690.90 ",No,F,Fajardo,Bachelor,16.00
+" $50,822.40 ",No,F,Juncos,MSc,15.00
+" $49,643.40 ",No,M,Carolina,MSc,10.00
+" $56,803.20 ",No,M,Fajardo,Bachelor,9.00
+" $51,860.10 ",Yes,M,Guayama,MBA,20.00
+" $51,960.80 ",Yes,F,Guaynabo,MSc,14.00
+" $47,760.70 ",No,F,Guaynabo,MBA,14.00
+" $49,194.50 ",Yes,M,Arecibo,MSc,14.00
+" $53,520.00 ",Yes,F,Camuy,Bachelor,19.00
+" $45,928.90 ",No,F,Camuy,Bachelor,19.00
+" $55,173.30 ",Yes,F,Cayey,Bachelor,18.00
+" $52,809.50 ",Yes,M,Gurabo,Bachelor,16.00
+" $52,840.40 ",No,M,Ponce,Bachelor,19.00
+" $51,968.10 ",Yes,F,Salinas,MBA,12.00
+" $57,790.80 ",Yes,F,Rio Grande,Bachelor,9.00
+" $54,453.90 ",Yes,M,Bayamon,Bachelor,12.00
+" $52,386.20 ",Yes,M,Salinas,MBA,12.00
+" $58,429.10 ",Yes,M,Las Piedras,Bachelor,10.00
+" $54,842.20 ",Yes,M,Comerio,Bachelor,16.00
+" $51,934.20 ",No,F,Guaynabo,MSc,14.00
+" $46,099.20 ",No,M,Gurabo,MSc,17.00
+" $54,923.10 ",Yes,M,Aguadilla,Bachelor,19.00
+" $47,055.20 ",Yes,F,Yabucoa,Bachelor,16.00
+" $54,475.10 ",Yes,M,Gurabo,MSc,15.00
+" $48,862.60 ",No,M,Gurabo,MSc,15.00
+" $52,335.90 ",No,M,Bayamon,MBA,11.00
+" $51,360.70 ",Yes,M,Gurabo,MSc,15.00
+" $48,988.10 ",No,F,Isabela,Bachelor,18.00
+" $61,077.00 ",No,M,Guayama,MBA,20.00
+" $47,507.90 ",No,M,Camuy,Bachelor,16.00
+" $47,869.70 ",Yes,M,Carolina,Bachelor,10.00
+" $51,242.30 ",Yes,M,Ponce,MSc,12.00
+" $48,759.50 ",No,M,Las Piedras,Bachelor,10.00
+" $54,770.00 ",No,M,Gurabo,MSc,15.00
+" $54,155.40 ",Yes,F,Ponce,MBA,12.00
+" $56,228.60 ",Yes,F,Arecibo,MSc,16.00
+" $49,405.10 ",No,F,San Juan,Bachelor,19.00
+" $51,159.30 ",Yes,F,Arecibo,MSc,21.00
+" $54,854.70 ",No,F,Barceloneta,MBA,12.00
+" $45,579.90 ",Yes,M,Gurabo,MSc,15.00
+" $48,834.70 ",No,M,Gurabo,Bachelor,15.00
+" $53,896.40 ",Yes,F,Canovanas,Bachelor,17.00
+" $57,111.30 ",No,M,Arecibo,MSc,14.00
+" $52,879.90 ",Yes,F,Toa Baja,Bachelor,17.00
+" $45,401.50 ",Yes,M,Fajardo,Bachelor,9.00
+" $56,128.50 ",No,M,Gurabo,MSc,17.00
+" $52,733.50 ",Yes,M,Isabela,MSc,8.00
+" $51,413.70 ",No,M,Cidra,MSc,18.00
+" $55,041.20 ",Yes,M,Cidra,MSc,18.00
+" $56,283.40 ",No,M,Carolina,Bachelor,10.00
+" $46,190.90 ",Yes,M,Gurabo,Bachelor,16.00
+" $57,252.60 ",No,M,Arecibo,MSc,14.00
+" $56,167.00 ",Yes,M,Bayamon,MSc,12.00
+" $47,002.90 ",No,M,Gurabo,MBA,20.00
+" $57,416.10 ",Yes,M,Guaynabo,MBA,12.00
+" $54,900.60 ",Yes,M,Carolina,Bachelor,11.00
+" $49,118.30 ",No,M,Carolina,MSc,10.00
+" $59,343.00 ",Yes,F,Guaynabo,MSc,14.00
+" $55,929.80 ",Yes,M,Carolina,MSc,10.00
+" $52,532.60 ",Yes,F,Guaynabo,MSc,14.00
+" $54,975.40 ",No,F,Las Piedras,MBA,12.00
+" $52,707.50 ",Yes,F,Bayamon,MBA,10.00
+" $49,308.80 ",Yes,M,Gurabo,MBA,16.00
+" $57,657.60 ",Yes,F,Gurabo,Bachelor,10.00
+" $43,389.80 ",No,F,Guaynabo,MSc,14.00
+" $58,253.70 ",No,M,Carolina,MBA,10.00
+" $50,131.50 ",No,M,Bayamon,MBA,12.00
+" $51,416.20 ",Yes,M,San Juan,Bachelor,14.00
+" $53,290.90 ",Yes,M,Aguadilla,Bachelor,19.00
+" $45,425.70 ",No,M,Arecibo,MSc,21.00
+" $56,824.90 ",Yes,M,Gurabo,MBA,15.00
+" $57,681.20 ",Yes,M,Gurabo,MSc,17.00
+" $57,780.70 ",Yes,F,Juncos,MSc,15.00
+" $53,463.40 ",Yes,M,Bayamon,MSc,12.00
+" $47,453.70 ",No,M,Gurabo,MBA,15.00
+" $46,062.10 ",No,F,Cidra,Bachelor,10.00
+" $49,656.90 ",No,F,Juncos,MSc,15.00
+" $50,650.40 ",Yes,F,Caguas,Bachelor,17.00
+" $55,009.10 ",No,M,Gurabo,MSc,15.00
+" $50,373.90 ",Yes,F,Toa Baja,Bachelor,17.00
+" $49,096.70 ",No,M,Humacao,MSc,19.00
+" $54,671.80 ",Yes,M,Guayama,MBA,20.00
+" $49,388.60 ",No,M,Guaynabo,MBA,12.00
+" $50,267.00 ",Yes,F,Isabela,MSc,8.00
+" $51,139.40 ",Yes,M,Humacao,MBA,18.00
+" $54,271.60 ",No,M,Carolina,MSc,10.00
+" $53,363.70 ",Yes,M,San Juan,Bachelor,14.00
+" $44,013.70 ",Yes,M,Carolina,MSc,10.00
+" $47,716.30 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $43,770.80 ",No,F,Isabela,Bachelor,18.00
+" $46,565.60 ",Yes,M,Las Piedras,MBA,10.00
+" $51,738.90 ",No,F,Ponce,MBA,12.00
+" $49,308.00 ",Yes,F,Toa Baja,Bachelor,17.00
+" $53,323.90 ",No,M,San Juan,Bachelor,14.00
+" $54,659.30 ",No,F,San Juan,Bachelor,14.00
+" $46,081.20 ",No,M,Carolina,MBA,10.00
+" $53,407.80 ",Yes,F,Las Piedras,MBA,15.00
+" $46,296.60 ",No,F,Guaynabo,MBA,12.00
+" $49,491.10 ",Yes,F,Isabela,Bachelor,18.00
+" $54,857.60 ",Yes,M,Fajardo,Bachelor,9.00
+" $51,281.00 ",No,M,Isabela,MSc,8.00
+" $50,625.10 ",Yes,F,Fajardo,Bachelor,9.00
+" $58,682.00 ",Yes,M,Arecibo,MSc,14.00
+" $45,962.40 ",Yes,F,Comerio,Bachelor,16.00
+" $55,917.50 ",Yes,M,Gurabo,MSc,17.00
+" $48,568.50 ",Yes,M,Ponce,MBA,12.00
+" $55,100.20 ",Yes,M,Ponce,MSc,13.00
+" $55,883.40 ",No,M,Arecibo,MSc,17.00
+" $54,272.40 ",Yes,M,Carolina,MSc,10.00
+" $54,662.80 ",Yes,F,Fajardo,Bachelor,9.00
+" $55,297.60 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $57,152.80 ",No,F,San Lorenzo,Bachelor,16.00
+" $55,759.70 ",No,M,Carolina,MSc,10.00
+" $42,857.60 ",Yes,M,Juncos,MSc,15.00
+" $55,953.90 ",Yes,F,San Lorenzo,Bachelor,16.00
+" $58,379.50 ",No,M,Humacao,MSc,19.00
+" $54,006.70 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $50,333.20 ",No,M,Carolina,MSc,10.00
+" $50,473.20 ",Yes,M,Carolina,Bachelor,10.00
+" $47,642.80 ",No,M,Carolina,MBA,10.00
+" $55,563.90 ",Yes,M,Rio Grande,Bachelor,9.00
+" $51,670.90 ",No,M,Carolina,MBA,14.00
+" $52,072.30 ",Yes,M,Gurabo,MBA,15.00
+" $56,890.90 ",Yes,F,Arecibo,MSc,21.00
+" $54,970.90 ",No,F,Ponce,MBA,15.00
+" $54,317.00 ",Yes,M,Isabela,Bachelor,18.00
+" $52,846.70 ",Yes,F,San Juan,Bachelor,19.00
+" $49,387.50 ",No,F,Guaynabo,MSc,14.00
+" $51,144.70 ",No,F,San Juan,Bachelor,14.00
+" $54,835.00 ",No,M,Arecibo,MSc,14.00
+" $41,173.10 ",No,M,Gurabo,Bachelor,16.00
+" $54,531.50 ",Yes,M,Gurabo,MBA,10.00
+" $45,022.80 ",Yes,F,Rio Grande,Bachelor,9.00
+" $41,187.40 ",Yes,F,Las Piedras,MSc,14.00
+" $52,927.40 ",Yes,M,Fajardo,MBA,10.00
+" $54,823.30 ",Yes,F,San Juan,Bachelor,20.00
+" $56,870.10 ",Yes,M,Gurabo,MSc,18.00
+" $61,100.10 ",Yes,F,Carolina,Bachelor,18.00
+" $54,499.40 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $54,287.50 ",No,M,Isabela,MSc,8.00
+" $48,633.40 ",No,M,Las Piedras,MBA,10.00
+" $51,248.20 ",No,M,Gurabo,MSc,15.00
+" $48,909.90 ",Yes,M,Isabela,MSc,8.00
+" $58,524.20 ",Yes,F,Caguas,Bachelor,17.00
+" $56,311.60 ",No,M,Bayamon,MBA,12.00
+" $49,018.00 ",No,F,Ponce,MSc,13.00
+" $51,858.90 ",No,M,Utuado,MBA,10.00
+" $46,967.10 ",Yes,F,San Lorenzo,Bachelor,16.00
+" $58,639.70 ",Yes,F,Arecibo,MBA,10.00
+" $55,769.50 ",No,M,San Juan,MBA,15.00
+" $51,813.30 ",No,F,Carolina,MSc,14.00
+" $48,905.10 ",No,F,Ponce,MSc,13.00
+" $50,117.40 ",No,M,Gurabo,MBA,15.00
+" $52,237.20 ",Yes,F,Guaynabo,MSc,14.00
+" $49,894.90 ",Yes,F,Guaynabo,MSc,14.00
+" $50,957.40 ",Yes,F,San Juan,MBA,8.00
+" $47,030.70 ",Yes,M,Hatillo,Bachelor,18.00
+" $60,686.40 ",No,M,Bayamon,MBA,11.00
+" $46,988.30 ",Yes,F,Ponce,Bachelor,19.00
+" $60,038.60 ",Yes,M,Gurabo,MBA,16.00
+" $55,962.70 ",Yes,F,Fajardo,Bachelor,9.00
+" $57,114.20 ",Yes,F,Rio Grande,Bachelor,9.00
+" $56,010.60 ",Yes,M,Bayamon,MBA,11.00
+" $50,695.70 ",Yes,F,Guaynabo,MBA,14.00
+" $49,617.40 ",No,F,Bayamon,MSc,12.00
+" $55,257.20 ",No,M,Hatillo,Bachelor,18.00
+" $47,361.10 ",No,M,Bayamon,MBA,11.00
+" $58,682.40 ",Yes,M,Gurabo,Bachelor,16.00
+" $46,593.20 ",No,M,Gurabo,MBA,16.00
+" $49,106.00 ",Yes,F,Bayamon,MBA,12.00
+" $54,614.80 ",Yes,M,Gurabo,MBA,18.00
+" $54,077.10 ",No,M,Toa Alta,Bachelor,17.00
+" $51,382.90 ",Yes,M,Humacao,MSc,19.00
+" $51,735.50 ",No,M,Ponce,MSc,13.00
+" $44,406.70 ",Yes,M,Juncos,MBA,12.00
+" $54,197.80 ",Yes,F,Junco,Bachelor,20.00
+" $51,135.10 ",Yes,F,Las Piedras,MSc,10.00
+" $50,466.10 ",Yes,M,Bayamon,MBA,11.00
+" $53,872.00 ",No,M,Arecibo,MBA,10.00
+" $55,320.20 ",Yes,F,Bayamon,MBA,12.00
+" $50,762.20 ",No,M,Toa Alta,Bachelor,17.00
+" $51,173.20 ",No,F,Huamacao,Bachelor,21.00
+" $54,862.80 ",No,F,Guaynabo,MSc,14.00
+" $56,324.70 ",Yes,M,Guaynabo,MBA,12.00
+" $49,264.90 ",No,F,Guaynabo,MBA,14.00
+" $54,366.40 ",Yes,M,Ponce,MSc,12.00
+" $50,099.90 ",No,F,Guaynabo,MSc,14.00
+" $53,713.80 ",No,M,Guaynabo,MSc,14.00
+" $59,843.50 ",Yes,M,Carolina,MBA,10.00
+" $48,285.60 ",Yes,F,Guayama,MBA,20.00
+" $51,187.50 ",No,F,Humacao,MBA,19.00
+" $57,680.30 ",No,M,Gurabo,MBA,16.00
+" $55,408.60 ",Yes,M,San Juan,Bachelor,14.00
+" $48,423.60 ",No,M,Isabela,Bachelor,18.00
+" $59,530.00 ",Yes,M,Humacao,Bachelor,16.00
+" $47,129.30 ",Yes,M,Carolina,Bachelor,21.00
+" $46,692.70 ",No,M,Bayamon,MBA,12.00
+" $45,025.40 ",No,F,Isabela,MSc,17.00
+" $50,276.20 ",Yes,M,Barceloneta,MBA,20.00
+" $43,217.60 ",Yes,F,Bayamon,MBA,12.00
+" $55,082.90 ",No,F,Juncos,MSc,15.00
+" $45,433.40 ",Yes,F,Isabela,MBA,12.00
+" $52,912.20 ",Yes,F,Comerio,Bachelor,16.00
+" $54,318.80 ",Yes,M,Humacao,Bachelor,16.00
+" $53,223.50 ",Yes,F,Guaynabo,MSc,14.00
+" $48,437.70 ",No,M,Comerio,Bachelor,16.00
+" $57,948.90 ",Yes,M,Toa Alta,Bachelor,17.00
+" $51,278.50 ",Yes,M,Gurabo,Bachelor,15.00
+" $52,858.70 ",Yes,M,Carolina,MSc,10.00
+" $44,478.60 ",Yes,F,Guaynabo,MSc,14.00
+" $52,116.10 ",No,M,Fajardo,Bachelor,16.00
+" $60,552.80 ",Yes,M,San Juan,MBA,8.00
+" $49,142.90 ",Yes,F,Ponce,MBA,18.00
+" $50,583.40 ",Yes,F,Guaynabo,MBA,14.00
+" $52,342.40 ",Yes,M,Humacao,MBA,18.00
+" $50,519.50 ",No,F,Bayamon,MBA,12.00
+" $54,246.30 ",No,F,Humacao,MBA,19.00
+" $46,689.20 ",Yes,F,Toa Baja,Bachelor,17.00
+" $56,866.80 ",Yes,M,Humacao,Bachelor,16.00
+" $52,271.40 ",Yes,M,Las Piedras,MBA,14.00
+" $56,600.00 ",Yes,F,Juncos,Bachelor,8.00
+" $57,282.30 ",Yes,M,Juncos,MSc,15.00
+" $43,038.00 ",Yes,M,Carolina,MSc,10.00
+" $51,745.00 ",No,M,Juncos,MSc,15.00
+" $58,346.60 ",Yes,M,Gurabo,MBA,12.00
+" $57,787.10 ",Yes,F,Isabela,Bachelor,18.00
+" $52,853.60 ",No,F,Guaynabo,MSc,14.00
+" $48,076.10 ",Yes,M,Gurabo,MSc,15.00
+" $52,863.70 ",No,M,Carolina,MSc,14.00
+" $56,299.20 ",Yes,F,Gurabo,Bachelor,15.00
+" $53,881.10 ",Yes,F,Las Piedras,MSc,10.00
+" $51,382.60 ",No,F,Caguas,Bachelor,17.00
+" $41,404.90 ",Yes,M,Ponce,MSc,13.00
+" $56,208.20 ",No,M,Gurabo,Bachelor,16.00
+" $49,607.10 ",No,F,San Juan,Bachelor,19.00
+" $55,499.60 ",No,M,Humacao,MSc,19.00
+" $51,814.80 ",Yes,M,Gurabo,MSc,18.00
+" $44,647.90 ",Yes,F,Bayamon,MBA,10.00
+" $57,332.40 ",Yes,M,Isabela,Bachelor,8.00
+" $48,911.50 ",No,F,Guaynabo,MBA,14.00
+" $55,450.40 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $45,613.70 ",Yes,M,Carolina,MSc,14.00
+" $55,432.70 ",No,M,Gurabo,MBA,16.00
+" $56,008.50 ",Yes,F,Barceloneta,Bachelor,18.00
+" $57,279.20 ",Yes,M,Carolina,MBA,12.00
+" $52,798.70 ",Yes,F,Bayamon,MSc,12.00
+" $55,251.90 ",No,F,Yabucoa,Bachelor,16.00
+" $48,875.80 ",No,M,Hatillo,Bachelor,19.00
+" $52,342.10 ",Yes,M,Cidra,MSc,18.00
+" $47,088.70 ",No,M,Isabela,MBA,8.00
+" $54,171.00 ",Yes,F,Ponce,Bachelor,13.00
+" $53,576.00 ",Yes,M,Utuado,MBA,10.00
+" $60,629.60 ",No,F,Isabela,Bachelor,18.00
+" $52,194.40 ",Yes,M,Gurabo,MSc,17.00
+" $52,940.10 ",Yes,M,Isabela,MBA,8.00
+" $48,093.60 ",Yes,M,Gurabo,MBA,15.00
+" $54,886.00 ",Yes,F,Ponce,MSc,8.00
+" $54,896.60 ",Yes,F,Toa Baja,Bachelor,17.00
+" $52,141.90 ",No,M,Bayamon,MBA,11.00
+" $48,369.60 ",No,M,Camuy,Bachelor,16.00
+" $52,989.40 ",No,F,San Juan,Bachelor,19.00
+" $42,488.70 ",Yes,F,Junco,Bachelor,20.00
+" $47,137.30 ",Yes,M,Humacao,Bachelor,16.00
+" $48,393.20 ",No,F,Gurabo,MBA,18.00
+" $54,628.10 ",No,M,Arecibo,MSc,14.00
+" $51,548.90 ",No,M,Juncos,MBA,12.00
+" $50,111.40 ",No,M,Gurabo,Bachelor,16.00
+" $49,633.10 ",Yes,F,Isabela,MSc,8.00
+" $59,564.50 ",Yes,F,Rio Grande,Bachelor,9.00
+" $49,755.70 ",Yes,M,Humacao,MSc,18.00
+" $55,933.40 ",Yes,M,Barceloneta,MBA,18.00
+" $55,537.70 ",Yes,F,Ponce,Bachelor,15.00
+" $52,111.20 ",Yes,M,Arecibo,MSc,17.00
+" $51,591.90 ",Yes,M,Hatillo,Bachelor,18.00
+" $57,084.60 ",Yes,M,Juncos,MSc,15.00
+" $48,539.70 ",No,M,Isabela,MSc,17.00
+" $49,580.20 ",Yes,M,Isabela,Bachelor,8.00
+" $47,504.60 ",Yes,M,Guaynabo,MBA,12.00
+" $45,297.50 ",Yes,M,Fajardo,Bachelor,9.00
+" $58,004.50 ",Yes,M,Carolina,MSc,14.00
+" $54,164.80 ",No,M,Carolina,Bachelor,21.00
+" $53,043.40 ",Yes,F,San Juan,Bachelor,19.00
+" $45,226.10 ",No,M,Barceloneta,MBA,20.00
+" $53,849.10 ",No,M,Bayamon,Bachelor,12.00
+" $50,001.20 ",No,M,Aibonito,Bachelor,20.00
+" $48,949.40 ",No,M,Isabela,Bachelor,18.00
+" $50,409.80 ",No,F,Hatillo,Bachelor,8.00
+" $44,980.00 ",Yes,F,Humacao,MBA,19.00
+" $48,379.80 ",Yes,F,Guaynabo,MBA,14.00
+" $54,439.50 ",No,M,Arecibo,MSc,14.00
+" $52,217.20 ",Yes,F,Guaynabo,MSc,14.00
+" $53,043.70 ",No,M,Aguadilla,Bachelor,19.00
+" $50,959.00 ",Yes,M,Carolina,MSc,14.00
+" $49,320.70 ",Yes,M,Carolina,MSc,10.00
+" $53,979.20 ",No,M,Caguas,Bachelor,16.00
+" $52,981.80 ",No,F,Comerio,Bachelor,16.00
+" $54,310.00 ",No,M,San Juan,MBA,14.00
+" $49,200.60 ",Yes,M,Juncos,MSc,15.00
+" $54,057.10 ",No,F,Junco,Bachelor,20.00
+" $47,182.10 ",Yes,F,Bayamon,MSc,11.00
+" $56,233.10 ",Yes,M,Rio Grande,Bachelor,9.00
+" $54,659.30 ",Yes,F,Carolina,MSc,10.00
+" $49,867.50 ",Yes,F,Caguas,MBA,12.00
+" $50,934.50 ",Yes,M,Guaynabo,MBA,12.00
+" $58,221.30 ",Yes,M,Ponce,Bachelor,19.00
+" $48,329.80 ",Yes,M,Camuy,Bachelor,16.00
+" $52,526.40 ",Yes,F,Bayamon,MSc,12.00
+" $48,537.60 ",No,M,Juncos,MBA,12.00
+" $50,315.10 ",No,M,Ponce,MSc,13.00
+" $53,311.80 ",Yes,M,Caguas,Bachelor,16.00
+" $50,168.30 ",No,M,Gurabo,MBA,16.00
+" $60,846.10 ",No,F,Las Piedras,MBA,20.00
+" $56,255.90 ",No,F,Isabela,MSc,17.00
+" $43,364.50 ",No,M,Juncos,MBA,12.00
+" $53,277.90 ",No,F,Ponce,MBA,18.00
+" $55,351.90 ",Yes,M,Gurabo,Bachelor,16.00
+" $55,670.20 ",Yes,F,Bayamon,MBA,12.00
+" $44,956.50 ",No,F,Salinas,MBA,12.00
+" $54,294.10 ",Yes,F,Juncos,Bachelor,8.00
+" $53,621.80 ",Yes,M,Gurabo,Bachelor,16.00
+" $43,934.40 ",Yes,M,Carolina,MSc,10.00
+" $58,801.60 ",No,M,Toa Alta,Bachelor,17.00
+" $48,523.40 ",Yes,M,Barceloneta,MBA,12.00
+" $47,809.80 ",No,F,Carolina,Bachelor,11.00
+" $53,263.90 ",Yes,M,Gurabo,MBA,16.00
+" $53,562.20 ",No,M,Cidra,MSc,18.00
+" $50,253.40 ",No,M,Guayama,MBA,20.00
+" $51,549.60 ",Yes,M,Gurabo,MSc,15.00
+" $55,976.70 ",Yes,M,Guayama,MBA,20.00
+" $50,957.70 ",Yes,M,Carolina,MBA,14.00
+" $53,271.70 ",Yes,F,San Juan,Bachelor,19.00
+" $46,663.90 ",No,M,Bayamon,Bachelor,11.00
+" $46,682.20 ",Yes,F,Juncos,MSc,15.00
+" $53,983.70 ",Yes,M,Las Piedras,Bachelor,20.00
+" $51,920.10 ",Yes,F,Caguas,Bachelor,17.00
+" $51,111.70 ",No,M,Carolina,Bachelor,10.00
+" $51,860.70 ",Yes,M,San Juan,Bachelor,14.00
+" $44,857.20 ",No,F,Ponce,MBA,15.00
+" $47,832.60 ",Yes,M,Guaynabo,MBA,16.00
+" $55,591.20 ",Yes,M,Las Piedras,MBA,12.00
+" $55,153.10 ",Yes,M,San Juan,MBA,14.00
+" $55,976.70 ",Yes,M,Hatillo,MBA,20.00
+" $46,995.90 ",Yes,M,Arecibo,MSc,21.00
+" $44,348.10 ",Yes,F,Rio Grande,Bachelor,9.00
+" $55,109.70 ",Yes,M,Utuado,MBA,10.00
+" $48,815.20 ",No,M,Guaynabo,MBA,16.00
+" $51,221.90 ",Yes,M,Carolina,Bachelor,11.00
+" $55,769.00 ",Yes,M,Bayamon,Bachelor,11.00
+" $45,120.90 ",Yes,F,Hatillo,Bachelor,19.00
+" $57,560.70 ",Yes,M,Loiza,Bachelor,11.00
+" $50,131.20 ",No,M,Carolina,MBA,12.00
+" $52,401.30 ",Yes,M,Carolina,MSc,10.00
+" $44,912.10 ",Yes,M,Carolina,MSc,10.00
+" $52,983.30 ",No,M,Gurabo,MBA,16.00
+" $50,124.40 ",No,M,Gurabo,MBA,18.00
+" $56,301.40 ",No,F,San Juan,Bachelor,19.00
+" $51,036.00 ",No,F,Ponce,MBA,12.00
+" $60,718.40 ",Yes,F,Juncos,MSc,8.00
+" $52,425.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $50,842.90 ",Yes,F,Ponce,Bachelor,15.00
+" $50,177.30 ",No,F,Ponce,MSc,18.00
+" $51,815.10 ",Yes,M,Gurabo,MSc,15.00
+" $50,888.00 ",Yes,M,Rio Grande,Bachelor,16.00
+" $53,745.20 ",Yes,F,Bayamon,MSc,11.00
+" $56,660.90 ",No,M,Gurabo,MSc,15.00
+" $47,581.90 ",Yes,M,Rio Grande,Bachelor,9.00
+" $48,177.20 ",No,F,Las Piedras,MBA,15.00
+" $49,636.00 ",No,M,Carolina,MSc,14.00
+" $51,591.00 ",Yes,F,Guaynabo,MSc,14.00
+" $51,553.80 ",No,M,Fajardo,MBA,10.00
+" $52,066.10 ",Yes,F,Bayamon,MBA,12.00
+" $57,264.70 ",Yes,F,Carolina,Bachelor,11.00
+" $59,266.10 ",No,F,Guaynabo,Bachelor,14.00
+" $59,288.00 ",No,M,Juncos,MSc,15.00
+" $59,026.40 ",Yes,M,Cayey,MBA,12.00
+" $48,080.80 ",No,M,Ponce,MSc,13.00
+" $52,121.30 ",No,M,Guaynabo,MBA,16.00
+" $47,965.20 ",No,M,Gurabo,MBA,18.00
+" $57,471.10 ",Yes,F,Caguas,Bachelor,17.00
+" $51,661.10 ",No,M,Guayama,MBA,20.00
+" $47,564.10 ",Yes,F,Toa Baja,Bachelor,17.00
+" $53,952.10 ",No,F,Caguas,Bachelor,17.00
+" $50,453.10 ",No,F,Bayamon,MSc,11.00
+" $55,820.10 ",Yes,M,Cidra,MSc,18.00
+" $58,310.80 ",Yes,F,Hatillo,MBA,20.00
+" $52,141.00 ",Yes,M,Gurabo,MBA,20.00
+" $49,162.90 ",No,F,Caguas,MBA,8.00
+" $53,661.70 ",Yes,M,Gurabo,MSc,17.00
+" $51,438.00 ",No,F,Caguas,Bachelor,17.00
+" $51,746.60 ",No,M,Carolina,MBA,10.00
+" $49,782.20 ",No,F,Barceloneta,MBA,12.00
+" $50,023.20 ",Yes,M,Humacao,MBA,18.00
+" $49,674.00 ",No,M,Gurabo,MSc,15.00
+" $53,779.90 ",Yes,M,Arecibo,MSc,17.00
+" $51,107.10 ",Yes,F,Ponce,MBA,18.00
+" $52,123.20 ",Yes,M,San Juan,Bachelor,14.00
+" $49,586.30 ",Yes,M,Humacao,MSc,19.00
+" $52,260.00 ",Yes,F,Guaynabo,MBA,14.00
+" $52,645.60 ",Yes,F,Guaynabo,MSc,14.00
+" $47,212.10 ",No,F,San Juan,Bachelor,21.00
+" $54,576.90 ",Yes,M,Humacao,MSc,18.00
+" $53,421.70 ",Yes,M,Rio Grande,Bachelor,9.00
+" $51,045.70 ",Yes,F,Guaynabo,MBA,12.00
+" $49,207.80 ",No,F,Guaynabo,MBA,14.00
+" $56,664.70 ",No,M,Ponce,MSc,18.00
+" $54,947.80 ",Yes,M,Carolina,MBA,8.00
+" $55,183.70 ",No,M,Arecibo,MSc,14.00
+" $59,683.70 ",Yes,M,Carolina,MBA,8.00
+" $43,500.80 ",No,M,Gurabo,MSc,15.00
+" $48,505.70 ",Yes,F,Juncos,MSc,8.00
+" $54,290.40 ",Yes,F,Hatillo,Bachelor,8.00
+" $61,153.20 ",Yes,F,Yabucoa,Bachelor,16.00
+" $54,628.80 ",Yes,F,San Juan,Bachelor,14.00
+" $51,175.40 ",No,M,Isabela,MBA,8.00
+" $53,974.60 ",Yes,F,Cayey,Bachelor,18.00
+" $50,162.60 ",Yes,M,Carolina,MSc,10.00
+" $52,680.00 ",Yes,M,Ponce,MSc,13.00
+" $53,878.70 ",Yes,F,Comerio,Bachelor,16.00
+" $49,809.90 ",No,M,Guayama,MBA,20.00
+" $51,760.90 ",No,M,Toa Alta,Bachelor,17.00
+" $56,593.80 ",No,M,Arecibo,MSc,14.00
+" $55,353.20 ",Yes,M,Gurabo,MSc,15.00
+" $49,584.90 ",Yes,M,Caguas,MBA,8.00
+" $51,894.10 ",Yes,M,Carolina,MSc,14.00
+" $50,260.70 ",Yes,F,Caguas,Bachelor,17.00
+" $50,349.30 ",Yes,M,San Juan,Bachelor,14.00
+" $51,628.10 ",Yes,M,Rio Grande,Bachelor,9.00
+" $49,092.30 ",Yes,M,Aguadilla,Bachelor,19.00
+" $48,493.60 ",Yes,F,Juncos,Bachelor,8.00
+" $53,332.80 ",Yes,F,Ponce,MSc,8.00
+" $41,556.10 ",Yes,F,Rio Grande,Bachelor,9.00
+" $52,247.10 ",Yes,F,Humacao,MSc,19.00
+" $55,480.30 ",Yes,M,Carolina,MBA,10.00
+" $45,377.00 ",Yes,M,Las Piedras,Bachelor,10.00
+" $49,003.10 ",Yes,M,Gurabo,Bachelor,16.00
+" $49,082.80 ",No,M,Ponce,MBA,12.00
+" $48,698.30 ",Yes,M,Gurabo,MSc,15.00
+" $59,284.60 ",Yes,F,Ponce,MBA,12.00
+" $47,554.80 ",Yes,M,Gurabo,MBA,18.00
+" $52,656.90 ",Yes,F,Guaynabo,MBA,14.00
+" $55,309.60 ",Yes,M,Barceloneta,MBA,18.00
+" $50,293.10 ",Yes,M,Carolina,MBA,8.00
+" $50,801.20 ",No,M,Gurabo,MSc,17.00
+" $53,457.10 ",No,M,Carolina,Bachelor,10.00
+" $55,517.70 ",Yes,F,Guaynabo,MSc,14.00
+" $53,463.10 ",No,M,Carolina,MBA,14.00
+" $54,001.10 ",Yes,F,Loiza,Bachelor,11.00
+" $49,064.90 ",Yes,F,Arecibo,MSc,16.00
+" $55,643.40 ",Yes,M,Gurabo,Bachelor,16.00
+" $55,295.90 ",Yes,M,Carolina,MBA,12.00
+" $49,528.00 ",No,F,Isabela,MSc,17.00
+" $50,878.90 ",No,F,Guaynabo,MSc,14.00
+" $58,603.10 ",Yes,F,Loiza,Bachelor,11.00
+" $56,389.60 ",No,F,San Juan,Bachelor,19.00
+" $44,834.90 ",No,M,Cayey,MBA,12.00
+" $48,152.50 ",Yes,M,Ponce,MSc,12.00
+" $56,537.70 ",Yes,F,Comerio,Bachelor,16.00
+" $54,675.80 ",Yes,M,Gurabo,MBA,16.00
+" $58,586.80 ",No,F,Aibonito,Bachelor,20.00
+" $60,958.80 ",No,M,Carolina,Bachelor,10.00
+" $53,109.50 ",Yes,M,Gurabo,MBA,16.00
+" $44,906.70 ",Yes,F,Isabela,Bachelor,8.00
+" $52,097.10 ",Yes,M,Cayey,MBA,12.00
+" $49,201.70 ",Yes,F,San Lorenzo,Bachelor,16.00
+" $55,460.50 ",Yes,M,Gurabo,MBA,16.00
+" $58,127.60 ",Yes,M,Rio Grande,Bachelor,9.00
+" $54,013.80 ",Yes,M,Arecibo,MSc,21.00
+" $47,114.00 ",Yes,M,Guaynabo,MBA,12.00
+" $51,315.40 ",Yes,M,Toa Baja,Bachelor,17.00
+" $52,819.90 ",Yes,F,Junco,Bachelor,20.00
+" $51,718.70 ",No,M,Arecibo,MSc,21.00
+" $61,557.70 ",Yes,M,Juncos,MSc,15.00
+" $56,415.80 ",No,F,Bayamon,MSc,12.00
+" $50,911.60 ",No,M,Guaynabo,MBA,16.00
+" $52,375.10 ",Yes,F,Yabucoa,Bachelor,16.00
+" $44,483.50 ",No,M,Gurabo,Bachelor,15.00
+" $51,045.70 ",Yes,M,Las Piedras,MBA,14.00
+" $44,887.60 ",No,F,Guaynabo,MSc,14.00
+" $54,314.00 ",Yes,F,Fajardo,Bachelor,9.00
+" $52,756.70 ",Yes,M,Carolina,MBA,8.00
+" $51,330.50 ",No,F,Isabela,MSc,17.00
+" $59,095.10 ",Yes,M,Ponce,MSc,13.00
+" $48,550.90 ",No,F,Ponce,MBA,13.00
+" $48,689.10 ",No,M,Isabela,MBA,12.00
+" $50,974.40 ",No,M,Gurabo,Bachelor,16.00
+" $57,856.00 ",Yes,M,Las Piedras,MBA,12.00
+" $55,151.80 ",Yes,M,Guaynabo,MBA,16.00
+" $45,173.20 ",Yes,M,Gurabo,MBA,16.00
+" $48,538.50 ",Yes,F,San Juan,Bachelor,14.00
+" $55,869.70 ",Yes,M,Bayamon,MBA,11.00
+" $56,493.20 ",No,F,Guaynabo,MSc,14.00
+" $53,354.50 ",Yes,F,Guaynabo,MSc,14.00
+" $53,409.10 ",Yes,M,Juncos,MSc,15.00
+" $51,589.70 ",No,M,Gurabo,MBA,18.00
+" $49,040.30 ",No,M,Arecibo,MSc,21.00
+" $57,154.20 ",No,M,Humacao,MSc,18.00
+" $51,944.60 ",No,M,Gurabo,MSc,17.00
+" $52,895.70 ",Yes,F,Ponce,Bachelor,15.00
+" $58,250.40 ",Yes,M,Carolina,Bachelor,10.00
+" $49,415.40 ",No,M,Las Piedras,Bachelor,20.00
+" $44,669.20 ",Yes,M,Juncos,MSc,15.00
+" $55,900.10 ",Yes,F,Toa Alta,Bachelor,17.00
+" $56,675.40 ",No,F,Ponce,MBA,8.00
+" $54,928.10 ",Yes,F,Hatillo,Bachelor,19.00
+" $50,991.30 ",No,M,Arecibo,MSc,17.00
+" $52,790.40 ",No,M,Arecibo,MSc,14.00
+" $48,000.70 ",Yes,M,Carolina,Bachelor,10.00
+" $50,432.60 ",No,M,Guaynabo,MBA,16.00
+" $52,245.20 ",No,F,Salinas,MBA,12.00
+" $58,407.10 ",Yes,M,Guayama,MBA,20.00
+" $53,725.70 ",Yes,M,Arecibo,MSc,17.00
+" $52,706.30 ",No,M,Gurabo,Bachelor,16.00
+" $51,705.50 ",Yes,F,Isabela,MSc,8.00
+" $53,825.90 ",Yes,F,Comerio,Bachelor,16.00
+" $44,715.40 ",No,M,Fajardo,MBA,10.00
+" $56,427.50 ",Yes,F,San Juan,Bachelor,19.00
+" $52,740.40 ",Yes,F,Ponce,MBA,18.00
+" $54,106.80 ",Yes,M,Juncos,MSc,15.00
+" $55,069.40 ",No,M,Juncos,MBA,12.00
+" $49,476.20 ",No,M,Humacao,Bachelor,16.00
+" $52,460.70 ",Yes,F,Caguas,MBA,8.00
+" $46,170.10 ",No,M,Gurabo,MBA,16.00
+" $44,947.10 ",No,M,Caguas,Bachelor,19.00
+" $50,428.40 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $43,406.50 ",Yes,M,Juncos,MSc,15.00
+" $50,204.30 ",No,M,Comerio,Bachelor,16.00
+" $51,553.20 ",No,M,Camuy,Bachelor,16.00
+" $57,304.50 ",Yes,M,Gurabo,MSc,17.00
+" $56,651.50 ",No,M,Bayamon,MBA,12.00
+" $47,172.50 ",No,F,Las Piedras,MSc,10.00
+" $49,199.50 ",No,M,Carolina,MBA,14.00
+" $54,404.50 ",No,M,Carolina,MBA,14.00
+" $47,704.30 ",No,M,Arecibo,MSc,14.00
+" $51,423.90 ",No,F,Guaynabo,MBA,14.00
+" $55,318.50 ",Yes,F,Guaynabo,MSc,14.00
+" $48,096.00 ",No,F,Junco,Bachelor,20.00
+" $47,238.20 ",Yes,F,Guaynabo,MSc,14.00
+" $47,592.10 ",No,M,Guaynabo,MBA,12.00
+" $57,195.50 ",Yes,F,Aibonito,Bachelor,20.00
+" $46,037.80 ",Yes,F,Junco,Bachelor,20.00
+" $52,801.60 ",Yes,M,Gurabo,MBA,15.00
+" $51,790.90 ",No,F,Hatillo,Bachelor,19.00
+" $57,190.30 ",Yes,M,Bayamon,Bachelor,11.00
+" $47,409.30 ",Yes,F,Guayama,MBA,20.00
+" $56,749.30 ",Yes,F,Fajardo,Bachelor,9.00
+" $51,884.90 ",No,M,Hatillo,Bachelor,19.00
+" $48,345.90 ",Yes,M,Guaynabo,MSc,14.00
+" $48,487.00 ",Yes,M,Guaynabo,MBA,12.00
+" $51,384.10 ",Yes,M,Isabela,MBA,12.00
+" $55,475.70 ",Yes,F,Guaynabo,MSc,14.00
+" $44,970.50 ",No,M,Gurabo,MSc,17.00
+" $55,234.90 ",No,M,Isabela,Bachelor,8.00
+" $47,429.00 ",Yes,M,Gurabo,MBA,16.00
+" $55,320.70 ",Yes,M,San Juan,Bachelor,14.00
+" $51,596.50 ",Yes,M,Bayamon,Bachelor,12.00
+" $52,215.10 ",Yes,M,Las Piedras,Bachelor,20.00
+" $59,859.10 ",Yes,M,Gurabo,MBA,20.00
+" $48,788.60 ",Yes,M,Carolina,MBA,8.00
+" $48,707.00 ",Yes,F,Arecibo,MSc,16.00
+" $47,896.70 ",No,M,Barceloneta,MBA,20.00
+" $45,889.50 ",Yes,M,Bayamon,MBA,11.00
+" $50,492.40 ",No,F,Ponce,MBA,18.00
+" $47,031.30 ",Yes,F,San Lorenzo,Bachelor,16.00
+" $46,155.90 ",No,M,Carolina,MBA,8.00
+" $49,888.90 ",Yes,F,Caguas,Bachelor,17.00
+" $53,425.70 ",Yes,M,Ponce,MSc,13.00
+" $47,207.90 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $61,739.30 ",Yes,F,San Juan,Bachelor,20.00
+" $51,816.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $49,761.30 ",No,F,Juncos,Bachelor,8.00
+" $48,091.70 ",No,F,Juncos,MSc,15.00
+" $49,052.40 ",Yes,M,Guayama,MBA,20.00
+" $56,479.50 ",Yes,M,Aibonito,Bachelor,20.00
+" $53,091.50 ",Yes,M,Isabela,Bachelor,18.00
+" $53,693.70 ",Yes,F,Juncos,MSc,15.00
+" $55,698.70 ",No,M,Caguas,Bachelor,16.00
+" $48,937.90 ",No,F,Caguas,Bachelor,17.00
+" $58,924.80 ",No,M,Isabela,MSc,8.00
+" $53,372.50 ",No,M,Caguas,MBA,12.00
+" $56,210.90 ",No,M,Cidra,MSc,18.00
+" $55,170.30 ",Yes,F,San Juan,Bachelor,21.00
+" $51,203.90 ",Yes,M,Gurabo,MSc,15.00
+" $48,242.70 ",Yes,F,Bayamon,MBA,10.00
+" $46,670.20 ",No,F,Gurabo,MBA,12.00
+" $56,431.00 ",No,F,San Juan,Bachelor,19.00
+" $51,466.30 ",Yes,M,Carolina,MSc,14.00
+" $46,097.50 ",Yes,M,Gurabo,MBA,16.00
+" $56,387.90 ",No,M,Carolina,MBA,10.00
+" $50,978.40 ",Yes,M,Humacao,MSc,18.00
+" $41,597.80 ",Yes,M,Arecibo,MSc,14.00
+" $55,923.60 ",Yes,F,Bayamon,MSc,12.00
+" $55,731.30 ",No,M,Bayamon,MBA,11.00
+" $59,126.40 ",No,F,Cidra,Bachelor,10.00
+" $52,260.90 ",Yes,F,Juncos,MSc,15.00
+" $53,497.40 ",Yes,M,Ponce,Bachelor,19.00
+" $55,353.70 ",Yes,M,Gurabo,MBA,16.00
+" $57,857.90 ",Yes,F,Guaynabo,MSc,14.00
+" $47,962.70 ",No,F,Barceloneta,Bachelor,18.00
+" $52,547.50 ",Yes,M,Caguas,Bachelor,17.00
+" $50,047.00 ",No,F,Fajardo,Bachelor,16.00
+" $56,207.10 ",No,M,Bayamon,MBA,11.00
+" $48,223.40 ",No,F,Caguas,Bachelor,17.00
+" $49,500.20 ",No,F,Guaynabo,MBA,14.00
+" $53,673.60 ",No,F,Guaynabo,MSc,14.00
+" $59,720.80 ",Yes,M,Gurabo,Bachelor,16.00
+" $54,350.40 ",No,F,Hatillo,Bachelor,8.00
+" $49,077.70 ",Yes,F,Ponce,MBA,18.00
+" $53,709.70 ",Yes,F,Comerio,Bachelor,16.00
+" $47,819.40 ",No,F,Guayama,Bachelor,20.00
+" $52,460.40 ",Yes,F,San Lorenzo,Bachelor,16.00
+" $53,938.70 ",Yes,F,Hatillo,MBA,20.00
+" $47,648.10 ",Yes,M,Isabela,MBA,8.00
+" $50,307.20 ",Yes,M,Gurabo,Bachelor,16.00
+" $53,133.90 ",Yes,M,Carolina,MSc,8.00
+" $45,544.50 ",Yes,M,Aguadilla,Bachelor,19.00
+" $54,231.00 ",No,M,Barceloneta,MSc,18.00
+" $47,287.10 ",No,M,Humacao,Bachelor,16.00
+" $50,328.30 ",Yes,F,Guaynabo,MSc,14.00
+" $49,730.80 ",No,F,Arecibo,MSc,16.00
+" $49,933.60 ",Yes,M,Gurabo,MBA,16.00
+" $50,069.60 ",No,M,Carolina,MSc,14.00
+" $50,685.50 ",Yes,F,Guaynabo,MBA,14.00
+" $61,095.00 ",No,M,Carolina,MBA,14.00
+" $51,579.00 ",Yes,M,Gurabo,MSc,17.00
+" $56,716.60 ",Yes,M,Juncos,MBA,12.00
+" $52,630.30 ",Yes,M,Gurabo,MBA,16.00
+" $53,241.40 ",No,M,Fajardo,Bachelor,16.00
+" $50,863.10 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $46,757.00 ",Yes,M,Fajardo,Bachelor,16.00
+" $56,976.20 ",Yes,M,Bayamon,MBA,11.00
+" $49,727.20 ",No,F,Arecibo,MSc,16.00
+" $53,927.50 ",Yes,F,Yabucoa,Bachelor,16.00
+" $58,127.60 ",No,F,Guaynabo,MSc,14.00
+" $51,165.80 ",No,F,Loiza,Bachelor,11.00
+" $49,144.10 ",No,M,Ponce,MBA,12.00
+" $58,506.10 ",No,F,Canovanas,Bachelor,11.00
+" $47,885.20 ",No,M,Arecibo,MSc,14.00
+" $50,127.10 ",No,F,Toa Baja,Bachelor,17.00
+" $43,529.60 ",No,M,Guaynabo,MBA,12.00
+" $44,956.50 ",No,M,Guaynabo,MSc,14.00
+" $46,699.00 ",No,M,Arecibo,MSc,14.00
+" $57,268.40 ",No,F,Las Piedras,MBA,14.00
+" $50,132.80 ",Yes,M,Barceloneta,MBA,20.00
+" $50,602.60 ",Yes,M,Carolina,MBA,10.00
+" $52,858.70 ",No,F,Humacao,MBA,19.00
+" $53,137.50 ",Yes,M,Arecibo,MSc,14.00
+" $55,504.70 ",No,M,Utuado,MBA,10.00
+" $52,081.50 ",Yes,M,Caguas,Bachelor,17.00
+" $55,286.20 ",No,F,Gurabo,Bachelor,10.00
+" $47,044.50 ",Yes,F,Humacao,MSc,19.00
+" $50,982.80 ",Yes,F,Ponce,MBA,15.00
+" $45,867.20 ",Yes,F,Ponce,MBA,8.00
+" $51,609.70 ",Yes,M,Cidra,MSc,18.00
+" $51,950.70 ",Yes,M,San Lorenzo,Bachelor,16.00
+" $52,347.90 ",Yes,M,Guaynabo,MBA,16.00
+" $44,974.50 ",No,M,Camuy,Bachelor,16.00
+" $54,644.10 ",Yes,F,Rio Grande,Bachelor,9.00
+" $63,538.70 ",No,F,Bayamon,MBA,10.00
+" $57,588.60 ",Yes,M,Ponce,Bachelor,19.00
+" $53,000.90 ",Yes,M,Gurabo,MBA,16.00
+" $49,688.80 ",No,M,Aibonito,Bachelor,20.00
+" $48,069.40 ",No,F,Juncos,MSc,8.00
+" $50,766.00 ",Yes,M,Caguas,Bachelor,15.00
+" $48,298.20 ",Yes,M,Carolina,MSc,15.00
+" $54,633.10 ",Yes,F,Ponce,MBA,18.00
+" $50,788.80 ",Yes,M,Ponce,MBA,12.00
+" $48,898.70 ",Yes,F,Carolina,MSc,10.00
+" $54,996.60 ",Yes,M,Bayamon,MBA,11.00
+" $51,095.50 ",Yes,F,Carolina,Bachelor,11.00
+" $52,888.10 ",Yes,M,Carolina,MBA,14.00
+" $47,961.30 ",Yes,F,Humacao,MSc,19.00
+" $57,866.30 ",Yes,F,Ponce,MBA,13.00
+" $52,716.90 ",Yes,F,Hatillo,Bachelor,8.00
+" $45,223.70 ",No,F,Ponce,MBA,15.00
+" $48,194.40 ",Yes,F,Canovanas,Bachelor,11.00
+" $48,254.10 ",Yes,M,Gurabo,MSc,17.00
+" $48,482.30 ",No,F,Gurabo,MBA,18.00
+" $45,217.80 ",Yes,M,Gurabo,MBA,15.00
+" $50,216.90 ",Yes,M,Las Piedras,MBA,10.00
+" $49,701.90 ",No,M,Barceloneta,MBA,18.00
+" $49,966.40 ",No,M,Guaynabo,MBA,16.00
+" $50,282.50 ",Yes,F,Caguas,MSc,15.00
+" $53,131.00 ",No,M,Barceloneta,MBA,20.00
+" $61,095.00 ",No,F,Guaynabo,MSc,14.00
+" $51,838.70 ",Yes,F,Humacao,MBA,19.00
+" $56,090.90 ",Yes,M,Cayey,MSc,18.00
+" $53,581.40 ",No,F,Rio Grande,Bachelor,9.00
+" $51,433.70 ",No,F,Las Piedras,MBA,14.00
+" $53,725.70 ",No,M,Humacao,MSc,19.00
+" $48,290.10 ",Yes,M,Isabela,MSc,17.00
+" $50,404.60 ",Yes,M,Barceloneta,Bachelor,18.00
+" $44,351.60 ",No,M,Gurabo,MBA,16.00
+" $52,221.90 ",Yes,M,Ponce,MBA,15.00
+" $53,477.40 ",No,M,Gurabo,MBA,18.00
+" $50,027.00 ",No,F,Guaynabo,MSc,14.00
+" $55,218.70 ",Yes,M,Gurabo,MSc,15.00
+" $52,199.60 ",Yes,F,Humacao,MSc,19.00
+" $60,268.80 ",Yes,M,Gurabo,MSc,17.00
+" $45,530.90 ",No,M,Carolina,MSc,10.00
+" $50,649.70 ",Yes,F,Bayamon,MBA,12.00
+" $55,609.60 ",No,M,Las Piedras,Bachelor,10.00
+" $53,643.40 ",Yes,M,Fajardo,Bachelor,9.00
+" $45,610.60 ",Yes,F,Humacao,MBA,14.00
+" $47,434.60 ",No,M,Carolina,MBA,10.00
+" $54,897.00 ",Yes,M,Coamo,Bachelor,9.00
+" $46,150.00 ",No,M,Cayey,MBA,12.00
+" $45,611.60 ",Yes,M,Gurabo,Bachelor,16.00
+" $48,863.80 ",No,F,Bayamon,MSc,11.00
+" $55,349.70 ",Yes,M,Carolina,MBA,8.00
+" $54,156.10 ",Yes,M,Gurabo,MBA,16.00
+" $46,627.70 ",Yes,M,Las Piedras,MSc,10.00
+" $55,187.10 ",No,M,Carolina,MBA,10.00
+" $49,284.80 ",No,M,Juncos,MSc,18.00
+" $53,307.60 ",No,F,Fajardo,Bachelor,9.00
+" $52,626.90 ",No,M,Humacao,MBA,18.00
+" $56,344.70 ",Yes,F,Bayamon,MSc,12.00
+" $44,327.00 ",No,M,Gurabo,MSc,17.00
+" $54,276.00 ",No,F,Carolina,MBA,12.00
+" $55,875.80 ",No,M,Hatillo,MBA,20.00
+" $50,296.00 ",Yes,M,Cidra,Bachelor,10.00
+" $54,766.00 ",Yes,F,Gurabo,MBA,18.00
+" $49,286.30 ",Yes,M,Gurabo,MBA,16.00
+" $48,035.90 ",Yes,M,Gurabo,MBA,18.00
+" $55,079.10 ",Yes,F,Caguas,Bachelor,17.00
+" $52,689.00 ",Yes,F,Gurabo,Bachelor,10.00
+" $44,247.90 ",No,M,Bayamon,MBA,11.00
+" $51,751.80 ",Yes,F,Yabucoa,Bachelor,16.00
+" $59,861.30 ",Yes,F,Guaynabo,MBA,12.00
+" $51,645.80 ",No,M,Guaynabo,MBA,12.00
+" $50,385.60 ",Yes,F,Fajardo,Bachelor,9.00
+" $51,316.00 ",No,M,Gurabo,Bachelor,15.00
+" $45,254.50 ",No,F,Hatillo,Bachelor,19.00
+" $50,241.30 ",No,M,Barceloneta,MSc,18.00
+" $44,019.90 ",Yes,M,Bayamon,MBA,11.00
+" $50,888.60 ",Yes,F,Carolina,MSc,8.00
+" $50,684.90 ",No,M,Juncos,MSc,18.00
+" $47,621.60 ",No,M,Gurabo,Bachelor,15.00
+" $50,979.40 ",Yes,F,Ponce,MBA,15.00
+" $42,591.10 ",Yes,F,Carolina,MSc,10.00
+" $48,475.70 ",Yes,F,Ponce,Bachelor,15.00
+" $53,227.10 ",Yes,M,Isabela,MSc,8.00
+" $45,523.60 ",Yes,M,Carolina,MBA,8.00
+" $52,614.70 ",No,F,Salinas,MBA,12.00
+" $48,697.00 ",Yes,M,Ponce,MSc,13.00
+" $49,967.80 ",Yes,F,Guaynabo,MSc,14.00
+" $53,750.00 ",Yes,F,Guaynabo,Bachelor,14.00
+" $49,542.10 ",No,M,Bayamon,MBA,11.00
+" $56,841.50 ",No,M,San Lorenzo,Bachelor,16.00
+" $48,386.10 ",No,F,Arecibo,MSc,16.00
+" $58,442.00 ",Yes,M,Arecibo,MSc,14.00
+" $56,340.10 ",Yes,M,San Juan,MBA,14.00
+" $54,703.70 ",Yes,M,Isabela,MBA,8.00
+" $49,978.00 ",No,M,Arecibo,MSc,14.00
+" $49,576.70 ",Yes,M,Ponce,Bachelor,19.00
+" $46,797.90 ",No,F,Las Piedras,MBA,14.00
+" $52,393.30 ",Yes,M,Hatillo,Bachelor,18.00
+" $51,131.60 ",No,M,Aguadilla,Bachelor,19.00
+" $52,930.90 ",No,M,Bayamon,MBA,12.00
+" $50,043.60 ",Yes,F,Yabucoa,Bachelor,16.00
+" $54,284.10 ",Yes,F,Bayamon,MSc,11.00
+" $54,034.70 ",Yes,M,Camuy,Bachelor,16.00
+" $46,275.80 ",Yes,M,Barceloneta,MBA,18.00
+" $50,179.60 ",No,F,Canovanas,Bachelor,11.00
+" $55,558.30 ",No,F,Juncos,MSc,15.00
+" $52,658.70 ",Yes,M,Arecibo,MBA,10.00
+" $56,740.90 ",No,M,Arecibo,MBA,10.00
+" $46,000.80 ",No,F,Humacao,MBA,14.00
+" $44,600.20 ",No,F,Ponce,Bachelor,18.00
+" $53,661.40 ",Yes,F,Las Piedras,MSc,10.00
+" $46,152.60 ",No,M,Isabela,MBA,8.00
+" $54,588.10 ",Yes,F,Isabela,MSc,17.00
+" $44,275.30 ",Yes,M,Camuy,Bachelor,16.00
+" $52,165.50 ",Yes,M,Carolina,MBA,14.00
+" $48,267.80 ",No,M,Gurabo,MBA,17.00
+" $49,285.50 ",Yes,M,Barceloneta,MBA,12.00
+" $46,366.80 ",Yes,M,Cidra,MSc,18.00
+" $49,929.10 ",Yes,F,Humacao,MBA,19.00
+" $48,219.80 ",Yes,F,Las Piedras,MSc,15.00
+" $50,549.60 ",No,F,Hatillo,Bachelor,19.00
+" $51,847.30 ",Yes,M,Ponce,Bachelor,19.00
+" $49,867.50 ",Yes,M,Ponce,MSc,13.00
+" $54,212.00 ",No,F,Guayama,MBA,20.00
+" $49,958.20 ",Yes,M,Cayey,MBA,12.00
+" $48,037.30 ",Yes,F,Aguadilla,Bachelor,19.00
+" $57,745.30 ",Yes,F,Guaynabo,MSc,14.00
+" $51,960.50 ",No,F,Las Piedras,MBA,12.00
+" $51,482.90 ",Yes,M,Carolina,MSc,10.00
+" $51,249.20 ",Yes,F,San Juan,Bachelor,19.00
+" $53,168.80 ",Yes,F,Caguas,MSc,15.00
+" $53,071.90 ",Yes,M,Las Piedras,Bachelor,10.00
+" $56,438.10 ",No,M,Bayamon,Bachelor,12.00
+" $49,954.80 ",No,F,Ponce,MBA,15.00
+" $53,503.70 ",No,M,Humacao,MBA,18.00
+" $46,810.70 ",No,F,Ponce,MSc,13.00
+" $56,089.30 ",No,F,Juncos,Bachelor,8.00
+" $50,914.80 ",No,F,Humacao,MSc,19.00
+" $52,523.60 ",Yes,M,Gurabo,MBA,18.00
+" $52,299.80 ",No,F,Guaynabo,MSc,14.00
+" $56,548.60 ",Yes,F,Guaynabo,MBA,16.00
+" $53,055.90 ",Yes,F,Huamacao,Bachelor,21.00
+" $61,157.40 ",Yes,F,Caguas,Bachelor,17.00
+" $51,646.40 ",Yes,M,San Juan,Bachelor,14.00
+" $44,216.60 ",Yes,M,Comerio,Bachelor,16.00
+" $43,257.00 ",No,F,Fajardo,Bachelor,9.00
+" $51,516.70 ",Yes,M,Carolina,MSc,14.00
+" $52,808.20 ",Yes,M,Gurabo,MBA,18.00
+" $60,798.10 ",Yes,M,Gurabo,MSc,15.00
+" $48,399.40 ",Yes,M,Cidra,MSc,18.00
+" $43,031.30 ",No,M,Fajardo,Bachelor,9.00
+" $47,996.80 ",No,M,Ponce,Bachelor,19.00
+" $51,141.90 ",No,F,Hatillo,Bachelor,8.00
+" $55,055.50 ",Yes,F,Caguas,MBA,8.00
+" $48,110.20 ",Yes,M,Ponce,Bachelor,19.00
+" $56,693.10 ",Yes,F,Carolina,MSc,10.00
+" $52,602.30 ",Yes,M,Carolina,MSc,14.00
+" $51,406.00 ",No,F,Ponce,Bachelor,15.00
+" $48,656.90 ",No,M,Humacao,MSc,19.00
+" $55,382.80 ",Yes,F,Guaynabo,MSc,16.00
+" $54,049.30 ",No,M,Cayey,MBA,12.00
+" $60,893.10 ",Yes,M,Carolina,Bachelor,21.00
+" $53,988.00 ",Yes,M,Carolina,Bachelor,10.00
+" $51,534.20 ",No,M,Rio Grande,Bachelor,9.00
+" $45,498.10 ",Yes,M,Gurabo,MSc,17.00
+" $54,400.40 ",Yes,M,Isabela,MBA,12.00
+" $54,474.70 ",Yes,F,Las Piedras,MSc,11.00
+" $56,783.70 ",No,M,Isabela,Bachelor,18.00
+" $54,237.50 ",Yes,M,Carolina,MBA,10.00
+" $52,415.20 ",Yes,F,Caguas,Bachelor,17.00
+" $50,143.20 ",Yes,M,Ponce,Bachelor,19.00
+" $46,757.70 ",No,M,Canovanas,Bachelor,11.00
+" $53,687.50 ",Yes,F,Humacao,MBA,14.00
+" $56,386.70 ",Yes,F,Humacao,MSc,19.00
+" $50,835.00 ",Yes,M,Guayama,MBA,20.00
+" $49,860.90 ",No,M,Ponce,MBA,8.00
+" $54,293.00 ",No,M,San Juan,Bachelor,14.00
+" $51,172.00 ",Yes,M,Canovanas,Bachelor,11.00
+" $51,813.30 ",Yes,M,Arecibo,MSc,14.00
+" $56,032.10 ",Yes,F,Junco,Bachelor,20.00
+" $52,885.90 ",Yes,F,Junco,Bachelor,20.00
+" $51,150.90 ",No,M,Gurabo,MBA,10.00
+" $51,446.70 ",No,F,Ponce,Bachelor,19.00
+" $55,410.40 ",Yes,F,Humacao,MSc,19.00
+" $52,195.60 ",No,M,Carolina,MSc,8.00
+" $49,965.40 ",Yes,M,Gurabo,MSc,15.00
+" $48,337.00 ",No,M,Hatillo,Bachelor,19.00
+" $59,298.20 ",Yes,M,Gurabo,MBA,20.00
+" $51,564.70 ",No,M,Fajardo,Bachelor,9.00
+" $46,733.00 ",Yes,M,Gurabo,MSc,15.00
+" $55,077.40 ",Yes,M,Cidra,MSc,18.00
+" $56,360.80 ",No,M,Isabela,Bachelor,8.00
+" $54,439.20 ",Yes,F,Gurabo,Bachelor,15.00
+" $50,190.00 ",No,F,Huamacao,Bachelor,21.00
+" $52,258.10 ",No,F,Guaynabo,MBA,14.00
+" $56,316.70 ",Yes,F,Juncos,Bachelor,8.00
+" $53,170.70 ",Yes,F,Guaynabo,Bachelor,13.00
+" $47,031.30 ",No,F,Guaynabo,MSc,14.00
+" $54,523.10 ",Yes,F,Aguadilla,Bachelor,19.00
+" $49,740.20 ",No,M,Gurabo,MSc,17.00
+" $53,007.30 ",Yes,M,Gurabo,MBA,16.00
+" $52,973.60 ",No,M,Caguas,MBA,12.00
+" $47,655.50 ",Yes,M,Carolina,Bachelor,11.00
+" $48,889.50 ",No,M,Gurabo,Bachelor,16.00
+" $49,622.10 ",Yes,F,Guaynabo,Bachelor,13.00
+" $54,333.70 ",Yes,F,Junco,Bachelor,20.00
+" $55,799.70 ",No,M,Humacao,MSc,19.00
+" $50,325.30 ",No,F,Humacao,MSc,19.00
+" $43,271.90 ",Yes,F,Toa Alta,Bachelor,17.00
+" $44,298.60 ",No,M,Las Piedras,Bachelor,20.00
+" $51,606.30 ",Yes,F,Comerio,Bachelor,16.00
+" $52,095.60 ",Yes,F,Salinas,MBA,12.00
+" $52,836.60 ",No,F,Fajardo,Bachelor,9.00
+" $56,465.80 ",No,F,Isabela,MSc,17.00
+" $60,684.80 ",No,M,Isabela,MBA,8.00
+" $55,313.60 ",Yes,M,Humacao,MSc,19.00
+" $54,391.80 ",No,F,Guaynabo,MBA,14.00
+" $55,949.80 ",Yes,M,Gurabo,MSc,15.00
+" $59,049.00 ",Yes,M,Carolina,MBA,10.00
+" $50,750.40 ",Yes,M,San Juan,MBA,14.00
+" $43,321.60 ",Yes,M,Guaynabo,MBA,12.00
+" $46,476.90 ",Yes,M,Guaynabo,MBA,12.00
+" $54,595.80 ",Yes,F,Las Piedras,MSc,10.00
+" $49,463.40 ",No,F,Las Piedras,MSc,11.00
+" $49,966.70 ",Yes,M,Gurabo,MSc,15.00
+" $52,643.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $49,558.00 ",Yes,F,Junco,Bachelor,20.00
+" $60,423.90 ",No,M,Gurabo,MBA,15.00
+" $46,898.40 ",Yes,M,Gurabo,MSc,17.00
+" $47,085.00 ",Yes,F,Guaynabo,MBA,12.00
+" $52,973.10 ",Yes,M,Gurabo,MSc,17.00
+" $49,395.60 ",Yes,F,Guaynabo,MSc,14.00
+" $47,151.30 ",No,F,Yabucoa,Bachelor,16.00
+" $53,314.50 ",No,M,Carolina,Bachelor,18.00
+" $51,258.10 ",Yes,M,Comerio,Bachelor,16.00
+" $54,034.40 ",Yes,M,Juncos,MBA,12.00
+" $46,968.40 ",No,F,Guaynabo,MBA,14.00
+" $51,030.10 ",No,M,Ponce,Bachelor,19.00
+" $56,020.00 ",Yes,F,Guaynabo,MSc,14.00
+" $49,963.70 ",No,M,Gurabo,MBA,16.00
+" $52,643.70 ",Yes,F,Ponce,MBA,13.00
+" $53,467.40 ",Yes,M,Fajardo,MBA,10.00
+" $51,949.80 ",No,M,Juncos,MBA,12.00
+" $52,184.50 ",Yes,F,San Juan,Bachelor,10.00
+" $54,009.50 ",Yes,M,Humacao,MSc,19.00
+" $54,316.60 ",Yes,M,Gurabo,MBA,15.00
+" $46,649.00 ",Yes,M,Isabela,MSc,8.00
+" $44,244.30 ",No,F,Cayey,Bachelor,18.00
+" $54,880.70 ",Yes,F,Rio Grande,Bachelor,9.00
+" $49,879.60 ",Yes,F,Carolina,MBA,12.00
+" $48,761.20 ",Yes,F,Ponce,MBA,15.00
+" $52,362.10 ",Yes,M,Isabela,Bachelor,18.00
+" $52,268.30 ",No,F,Bayamon,MSc,11.00
+" $51,425.10 ",Yes,M,Caguas,Bachelor,15.00
+" $53,894.00 ",Yes,M,Bayamon,MBA,12.00
+" $53,217.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $49,473.20 ",Yes,M,Bayamon,MBA,11.00
+" $54,663.60 ",Yes,M,Arecibo,MSc,17.00
+" $47,971.00 ",No,F,Ponce,MSc,13.00
+" $46,872.70 ",No,F,Guaynabo,MSc,14.00
+" $45,919.80 ",Yes,F,Las Piedras,MSc,10.00
+" $56,029.40 ",No,M,Ponce,MSc,13.00
+" $50,813.60 ",Yes,M,Hatillo,MBA,20.00
+" $54,070.30 ",Yes,M,San Juan,Bachelor,14.00
+" $52,441.80 ",Yes,M,Ponce,Bachelor,19.00
+" $51,657.80 ",Yes,F,Ponce,MBA,12.00
+" $50,848.30 ",Yes,F,Humacao,MBA,19.00
+" $52,560.60 ",Yes,F,Guaynabo,MBA,14.00
+" $50,375.80 ",No,F,Isabela,MSc,17.00
+" $59,085.80 ",Yes,F,Bayamon,MSc,11.00
+" $51,975.80 ",Yes,M,Gurabo,MSc,18.00
+" $48,446.90 ",No,F,Juncos,MSc,15.00
+" $42,638.00 ",Yes,M,Las Piedras,MBA,12.00
+" $53,715.10 ",Yes,M,Carolina,Bachelor,18.00
+" $52,888.10 ",Yes,F,Guaynabo,MBA,14.00
+" $44,408.40 ",Yes,F,Guayama,MBA,20.00
+" $48,161.40 ",No,M,Coamo,Bachelor,9.00
+" $49,671.80 ",No,M,Las Piedras,Bachelor,10.00
+" $50,104.60 ",Yes,M,Gurabo,MBA,16.00
+" $57,469.50 ",Yes,M,Ponce,MSc,13.00
+" $51,599.90 ",Yes,M,Gurabo,MBA,18.00
+" $49,139.50 ",Yes,F,Rio Grande,Bachelor,9.00
+" $52,134.80 ",Yes,M,Gurabo,MBA,15.00
+" $55,128.70 ",No,F,Ponce,Bachelor,18.00
+" $47,896.20 ",No,M,Barceloneta,MBA,20.00
+" $54,898.60 ",Yes,M,Hatillo,Bachelor,19.00
+" $60,841.90 ",Yes,F,Hatillo,Bachelor,8.00
+" $57,283.00 ",No,F,San Juan,Bachelor,19.00
+" $57,368.40 ",Yes,M,Barceloneta,MSc,18.00
+" $55,668.80 ",Yes,M,Cidra,MSc,18.00
+" $50,379.10 ",No,F,Ponce,MBA,15.00
+" $46,038.60 ",Yes,M,Bayamon,MBA,12.00
+" $51,368.10 ",No,F,Huamacao,Bachelor,21.00
+" $58,058.30 ",Yes,F,Arecibo,MBA,10.00
+" $58,327.50 ",No,F,Camuy,Bachelor,19.00
+" $51,353.30 ",Yes,F,Caguas,Bachelor,17.00
+" $49,080.80 ",No,F,Las Piedras,MSc,15.00
+" $48,149.70 ",No,M,Carolina,Bachelor,10.00
+" $51,694.80 ",Yes,F,Ponce,MBA,12.00
+" $50,819.20 ",No,F,Bayamon,MSc,12.00
+" $55,353.70 ",Yes,M,Gurabo,MSc,18.00
+" $53,802.50 ",No,F,Guaynabo,Bachelor,13.00
+" $51,342.50 ",Yes,M,San Juan,Bachelor,14.00
+" $57,929.70 ",No,M,Humacao,Bachelor,16.00
+" $50,790.40 ",Yes,F,Guaynabo,MSc,14.00
+" $48,433.30 ",Yes,F,Caguas,MSc,15.00
+" $47,667.10 ",No,M,Isabela,MSc,8.00
+" $50,816.70 ",No,M,Carolina,Bachelor,11.00
+" $44,637.20 ",No,M,Guaynabo,MBA,12.00
+" $53,996.50 ",No,M,Arecibo,MSc,21.00
+" $54,691.50 ",Yes,M,Las Piedras,MBA,10.00
+" $45,800.20 ",Yes,M,Gurabo,Bachelor,16.00
+" $58,419.80 ",No,M,Ponce,MSc,12.00
+" $50,204.30 ",No,M,Gurabo,MBA,15.00
+" $47,920.50 ",Yes,M,Guaynabo,MBA,12.00
+" $41,290.20 ",No,M,San Juan,Bachelor,14.00
+" $53,274.90 ",No,M,Carolina,MSc,10.00
+" $48,584.60 ",No,M,Gurabo,MBA,16.00
+" $55,520.00 ",Yes,M,Ponce,MBA,15.00
+" $55,170.30 ",No,F,Bayamon,MBA,12.00
+" $52,987.80 ",Yes,F,Hatillo,MBA,20.00
+" $44,844.70 ",Yes,F,Hatillo,Bachelor,8.00
+" $56,760.30 ",Yes,F,Cayey,MSc,18.00
+" $51,641.20 ",Yes,M,Barceloneta,MBA,18.00
+" $47,910.10 ",No,M,Juncos,MSc,15.00
+" $50,460.90 ",Yes,M,Carolina,MSc,10.00
+" $52,244.90 ",No,F,Guaynabo,MSc,14.00
+" $51,153.70 ",Yes,M,Juncos,MSc,15.00
+" $59,574.20 ",Yes,M,Humacao,MSc,19.00
+" $51,460.50 ",No,M,Bayamon,MBA,11.00
+" $41,508.10 ",No,F,Juncos,MSc,8.00
+" $53,421.70 ",No,F,Guaynabo,MSc,14.00
+" $54,331.10 ",Yes,M,Bayamon,Bachelor,12.00
+" $44,530.60 ",No,M,Isabela,MSc,8.00
+" $56,933.60 ",Yes,M,Las Piedras,Bachelor,10.00
+" $53,539.10 ",Yes,M,Carolina,MSc,8.00
+" $52,590.40 ",Yes,M,Gurabo,Bachelor,16.00
+" $49,814.10 ",No,M,Humacao,MSc,19.00
+" $60,352.80 ",Yes,F,Guaynabo,MBA,14.00
+" $44,897.20 ",Yes,M,Caguas,MBA,10.00
+" $51,867.50 ",Yes,M,Rio Grande,Bachelor,9.00
+" $49,779.50 ",No,M,Humacao,MSc,19.00
+" $50,263.70 ",No,F,Isabela,Bachelor,18.00
+" $56,920.70 ",Yes,M,Carolina,MSc,10.00
+" $51,879.40 ",No,M,Gurabo,MBA,16.00
+" $45,087.90 ",No,F,Guaynabo,MBA,14.00
+" $48,421.00 ",No,M,Gurabo,Bachelor,16.00
+" $55,690.00 ",Yes,F,Fajardo,Bachelor,9.00
+" $51,469.40 ",No,M,Gurabo,MSc,17.00
+" $48,966.00 ",No,M,Bayamon,MBA,11.00
+" $49,943.80 ",Yes,M,Arecibo,MBA,10.00
+" $46,940.10 ",Yes,M,Carolina,MBA,12.00
+" $61,153.10 ",Yes,F,Camuy,Bachelor,19.00
+" $49,699.80 ",No,F,Las Piedras,MSc,11.00
+" $46,796.50 ",Yes,M,Carolina,MBA,10.00
+" $49,643.50 ",Yes,M,Las Piedras,Bachelor,10.00
+" $48,039.30 ",No,M,Gurabo,MBA,16.00
+" $60,036.20 ",Yes,F,Bayamon,MBA,10.00
+" $50,839.50 ",No,M,Humacao,MSc,19.00
+" $50,845.10 ",No,M,Gurabo,MSc,18.00
+" $44,965.80 ",Yes,M,Hatillo,Bachelor,19.00
+" $57,837.50 ",No,F,Juncos,MSc,15.00
+" $43,982.80 ",Yes,M,Arecibo,MSc,14.00
+" $49,075.80 ",Yes,F,Bayamon,MSc,12.00
+" $53,100.40 ",Yes,M,Gurabo,MBA,16.00
+" $52,949.00 ",Yes,F,Gurabo,Bachelor,10.00
+" $48,480.50 ",No,M,Gurabo,MSc,15.00
+" $50,084.40 ",No,F,Guaynabo,MSc,14.00
+" $53,184.30 ",Yes,F,Carolina,MSc,10.00
+" $54,410.50 ",Yes,M,Las Piedras,Bachelor,20.00
+" $48,840.70 ",Yes,M,Juncos,MSc,15.00
+" $51,299.80 ",No,M,Aguadilla,Bachelor,19.00
+" $55,590.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $54,985.80 ",Yes,M,Gurabo,MSc,17.00
+" $52,841.90 ",Yes,M,Guayama,MBA,20.00
+" $53,552.20 ",Yes,M,Guaynabo,MBA,16.00
+" $52,019.90 ",Yes,F,Ponce,Bachelor,18.00
+" $53,844.30 ",Yes,F,Cayey,Bachelor,18.00
+" $48,117.30 ",Yes,M,Rio Grande,Bachelor,9.00
+" $52,880.20 ",Yes,M,San Juan,MBA,14.00
+" $47,862.70 ",No,M,Juncos,MSc,15.00
+" $60,878.80 ",Yes,M,San Juan,MBA,14.00
+" $51,019.40 ",Yes,M,Bayamon,MBA,11.00
+" $58,306.30 ",Yes,F,Fajardo,Bachelor,16.00
+" $56,543.70 ",Yes,F,Caguas,MSc,15.00
+" $51,255.00 ",No,F,Gurabo,MBA,12.00
+" $47,215.70 ",Yes,M,Barceloneta,MSc,18.00
+" $48,848.40 ",Yes,M,Canovanas,Bachelor,11.00
+" $48,451.70 ",Yes,M,Gurabo,Bachelor,16.00
+" $54,514.70 ",Yes,M,Hatillo,Bachelor,18.00
+" $48,573.60 ",Yes,F,Caguas,Bachelor,17.00
+" $46,739.20 ",Yes,M,Cidra,Bachelor,10.00
+" $45,715.50 ",No,M,Gurabo,MSc,15.00
+" $54,743.30 ",Yes,M,Carolina,MSc,15.00
+" $46,833.50 ",No,M,Carolina,MBA,12.00
+" $56,300.90 ",No,F,Gurabo,Bachelor,10.00
+" $45,145.10 ",No,F,Carolina,MSc,10.00
+" $50,487.20 ",Yes,F,Toa Alta,Bachelor,17.00
+" $54,164.80 ",No,M,Isabela,MBA,12.00
+" $53,966.80 ",Yes,M,Carolina,MSc,10.00
+" $47,411.00 ",No,M,Gurabo,Bachelor,16.00
+" $47,609.20 ",Yes,F,Isabela,Bachelor,18.00
+" $57,807.30 ",No,M,Toa Alta,Bachelor,17.00
+" $43,603.40 ",No,F,Hatillo,Bachelor,19.00
+" $56,862.10 ",Yes,M,Camuy,Bachelor,16.00
+" $52,323.90 ",Yes,F,Isabela,Bachelor,8.00
+" $48,247.70 ",No,F,Yabucoa,Bachelor,16.00
+" $52,541.30 ",No,F,Ponce,MSc,13.00
+" $54,820.50 ",Yes,F,Caguas,Bachelor,17.00
+" $47,787.90 ",No,F,Cidra,Bachelor,10.00
+" $49,356.40 ",Yes,M,Gurabo,Bachelor,16.00
+" $53,227.70 ",Yes,F,Guaynabo,MBA,14.00
+" $58,688.50 ",No,F,Caguas,Bachelor,11.00
+" $50,861.20 ",Yes,M,Gurabo,MBA,20.00
+" $46,718.40 ",No,M,Arecibo,MBA,10.00
+" $48,331.10 ",Yes,M,Cayey,MBA,12.00
+" $52,407.50 ",No,M,Carolina,MSc,14.00
+" $52,047.20 ",No,M,Bayamon,Bachelor,12.00
+" $52,461.90 ",No,M,Carolina,MBA,14.00
+" $58,618.20 ",No,F,Cayey,Bachelor,18.00
+" $42,193.80 ",No,M,San Juan,Bachelor,14.00
+" $48,867.40 ",No,M,Arecibo,MSc,14.00
+" $54,082.10 ",Yes,F,Ponce,MBA,8.00
+" $48,739.30 ",No,M,Carolina,Bachelor,10.00
+" $53,492.00 ",No,M,Rio Grande,Bachelor,9.00
+" $52,554.40 ",Yes,M,Gurabo,MBA,16.00
+" $52,286.40 ",No,F,Ponce,Bachelor,18.00
+" $57,655.80 ",Yes,M,Isabela,MBA,12.00
+" $54,471.70 ",Yes,M,San Juan,MBA,14.00
+" $49,386.70 ",No,M,Isabela,Bachelor,18.00
+" $53,334.40 ",Yes,M,Carolina,MBA,8.00
+" $48,890.70 ",No,M,Hatillo,Bachelor,19.00
+" $55,981.40 ",Yes,M,Carolina,Bachelor,10.00
+" $53,637.00 ",Yes,F,Fajardo,Bachelor,9.00
+" $48,641.80 ",No,M,San Lorenzo,Bachelor,16.00
+" $58,609.40 ",Yes,F,Bayamon,MBA,10.00
+" $49,346.70 ",No,M,Camuy,Bachelor,19.00
+" $45,891.30 ",No,M,Carolina,MBA,10.00
+" $49,486.70 ",No,M,Gurabo,Bachelor,15.00
+" $54,008.50 ",No,F,Guaynabo,MSc,14.00
+" $58,727.80 ",Yes,F,Guayama,MBA,20.00
+" $48,815.20 ",No,F,Guaynabo,MBA,14.00
+" $52,197.40 ",Yes,F,Las Piedras,MSc,10.00
+" $59,496.10 ",Yes,M,Carolina,MBA,10.00
+" $51,726.40 ",No,M,Gurabo,MBA,16.00
+" $51,926.50 ",No,M,Gurabo,MSc,15.00
+" $50,743.80 ",No,M,San Lorenzo,Bachelor,16.00
+" $57,172.60 ",Yes,F,Toa Baja,Bachelor,17.00
+" $54,452.00 ",Yes,M,Las Piedras,MBA,10.00
+" $53,886.30 ",Yes,F,Aguadilla,Bachelor,19.00
+" $51,226.90 ",No,M,Gurabo,Bachelor,15.00
+" $56,023.70 ",No,F,Guaynabo,MSc,14.00
+" $51,266.20 ",Yes,M,Gurabo,MSc,15.00
+" $47,157.30 ",Yes,F,Las Piedras,MBA,15.00
+" $53,945.00 ",No,F,Cayey,Bachelor,18.00
+" $52,724.70 ",Yes,M,San Juan,Bachelor,14.00
+" $53,883.90 ",Yes,M,Ponce,MSc,12.00
+" $54,489.90 ",Yes,M,Fajardo,Bachelor,9.00
+" $48,187.40 ",Yes,M,Humacao,MBA,18.00
+" $57,397.70 ",Yes,M,Hatillo,Bachelor,19.00
+" $56,576.60 ",Yes,M,Humacao,Bachelor,16.00
+" $55,439.50 ",Yes,M,San Juan,MBA,14.00
+" $47,605.00 ",Yes,F,Guaynabo,MBA,14.00
+" $57,726.50 ",Yes,M,Bayamon,MSc,12.00
+" $55,322.00 ",Yes,M,Isabela,MBA,8.00
+" $48,565.00 ",Yes,F,Huamacao,Bachelor,21.00
+" $52,046.80 ",No,M,Carolina,MBA,14.00
+" $43,904.30 ",No,M,Carolina,MSc,14.00
+" $53,120.70 ",No,M,Carolina,Bachelor,11.00
+" $57,671.60 ",Yes,F,Juncos,Bachelor,8.00
+" $51,511.80 ",Yes,F,Juncos,MSc,8.00
